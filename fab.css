@@ -1,0 +1,51 @@
+/* Botón flotante */
+.fab-reserva {
+  position: fixed;
+  right: 18px;
+  bottom: 18px;
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  background: #0d3c8f;        /* azul de tu sitio */
+  color: #fff;
+  text-decoration: none;
+  padding: 12px 16px;
+  border-radius: 999px;
+  font-weight: bold;
+  box-shadow: 0 10px 20px rgba(0,0,0,.2);
+  z-index: 10000;
+  transition: transform .2s ease, box-shadow .2s ease, opacity .2s ease;
+}
+
+.fab-reserva:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 14px 24px rgba(0,0,0,.25);
+}
+
+/* Efecto pulso suave */
+.fab-reserva::after {
+  content: "";
+  position: absolute;
+  inset: -8px;
+  border-radius: 999px;
+  border: 2px solid rgba(13,60,143,.35);
+  animation: fabPulse 2s infinite;
+}
+
+@keyframes fabPulse {
+  0%   { transform: scale(1);   opacity: .8; }
+  70%  { transform: scale(1.25); opacity: 0; }
+  100% { transform: scale(1.25); opacity: 0; }
+}
+
+/* Oculta el texto en móviles para que no estorbe */
+.fab-label { display: inline; }
+@media (max-width: 480px) {
+  .fab-label { display: none; }
+  .fab-reserva { padding: 14px; } /* más compacto */
+}
+
+/* Por si se superpone con el footer sticky de algún navegador */
+@media (max-height: 500px) {
+  .fab-reserva { bottom: 12px; }
+}

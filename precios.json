@@ -1,0 +1,1011 @@
+[
+  { "origen": "aeropuerto", "destino": "zona",   "rango": { "min": 1, "max": 4 }, "precio": 900 },
+  { "origen": "aeropuerto", "destino": "zona",   "rango": { "min": 5, "max": 8 }, "precio": 1400 },
+  { "origen": "zona", "destino": "aeropuerto",   "rango": { "min": 1, "max": 4 }, "precio": 900 },
+  { "origen": "zona", "destino": "aeropuerto",   "rango": { "min": 5, "max": 8 }, "precio": 1400 },
+
+  { "origen": "aeropuerto", "destino": "moon", "rango": { "min": 1, "max": 4 }, "precio": 900 },
+  { "origen": "aeropuerto", "destino": "moon", "rango": { "min": 5, "max": 8 }, "precio": 1400 },
+   { "origen": "moon", "destino": "aeropuerto", "rango": { "min": 1, "max": 4 }, "precio": 900 },
+  { "origen": "moon", "destino": "aeropuerto", "rango": { "min": 5, "max": 8 }, "precio": 1400 },
+
+  { "origen": "aeropuerto", "destino": "haven",   "rango": { "min": 1, "max": 4 }, "precio": 900 },
+  { "origen": "aeropuerto", "destino": "haven",   "rango": { "min": 5, "max": 8 }, "precio": 1400},
+ { "origen": "haven", "destino": "aeropuerto", "rango": { "min": 1, "max": 4 }, "precio": 900 },
+  { "origen": "haven", "destino": "aeropuerto", "rango": { "min": 5, "max": 8 }, "precio": 1400 },
+
+   { "origen": "aeropuerto", "destino": "hilton",   "rango": { "min": 1, "max": 4 }, "precio": 950 },
+  { "origen": "aeropuerto", "destino": "hilton",   "rango": { "min": 5, "max": 8 }, "precio": 1425},
+ { "origen": "hilton", "destino": "aeropuerto", "rango": { "min": 1, "max": 4 }, "precio": 950 },
+  { "origen": "hilton", "destino": "aeropuerto", "rango": { "min": 5, "max": 8 }, "precio": 1425 },
+
+   { "origen": "aeropuerto", "destino": "dreams",   "rango": { "min": 1, "max": 4 }, "precio": 1050 },
+  { "origen": "aeropuerto", "destino": "dreams",   "rango": { "min": 5, "max": 8 }, "precio": 1575},
+ { "origen": "dreams", "destino": "aeropuerto", "rango": { "min": 1, "max": 4 }, "precio": 1050 },
+  { "origen": "dreams", "destino": "aeropuerto", "rango": { "min": 5, "max": 8 }, "precio": 1575 },
+
+   { "origen": "aeropuerto", "destino": "royalton",   "rango": { "min": 1, "max": 4 }, "precio": 1050 },
+  { "origen": "aeropuerto", "destino": "royalton",   "rango": { "min": 5, "max": 8 }, "precio": 1575},
+ { "origen": "royalton", "destino": "aeropuerto", "rango": { "min": 1, "max": 4 }, "precio": 1050},
+  { "origen": "royalton", "destino": "aeropuerto", "rango": { "min": 5, "max": 8 }, "precio": 1575},
+
+{"origen":"aeropuerto","destino":"royalton1","rango":{"min":1,"max":4},"precio": 1050},
+{"origen":"aeropuerto","destino":"royalton1","rango":{"min":5,"max":8},"precio": 1575},
+{"origen":"royalton1","destino":"aeropuerto","rango":{"min":1,"max":4},"precio": 1050},
+{"origen":"royalton1","destino":"aeropuerto","rango":{"min":5,"max":8},"precio": 1575},
+
+{"origen":"aeropuerto","destino":"paraiso","rango":{"min":1,"max":4},"precio": 1050},
+{"origen":"aeropuerto","destino":"paraiso","rango":{"min":5,"max":8},"precio": 1575},
+{"origen":"paraiso","destino":"aeropuerto","rango":{"min":1,"max":4},"precio": 1050},
+{"origen":"paraiso","destino":"aeropuerto","rango":{"min":5,"max":8},"precio": 1575},
+
+{"origen":"aeropuerto","destino":"sensira","rango":{"min":1,"max":4},"precio": 1050},
+{"origen":"aeropuerto","destino":"sensira","rango":{"min":5,"max":8},"precio": 1575},
+{"origen":"sensira","destino":"aeropuerto","rango":{"min":1,"max":4},"precio": 1050},
+{"origen":"sensira","destino":"aeropuerto","rango":{"min":5,"max":8},"precio": 1575},
+
+{"origen":"aeropuerto","destino":"royalton1","rango":{"min":1,"max":4},"precio": 1050},
+{"origen":"aeropuerto","destino":"royalton1","rango":{"min":5,"max":8},"precio": 1575},
+{"origen":"royalton1","destino":"aeropuerto","rango":{"min":1,"max":4},"precio": 1050},
+{"origen":"royalton1","destino":"aeropuerto","rango":{"min":5,"max":8},"precio": 1575},
+
+{"origen":"aeropuerto","destino":"crown","rango":{"min":1,"max":4},"precio": 1050},
+{"origen":"aeropuerto","destino":"crown","rango":{"min":5,"max":8},"precio": 1575},
+{"origen":"crown","destino":"aeropuerto","rango":{"min":1,"max":4},"precio": 1050},
+{"origen":"crown","destino":"aeropuerto","rango":{"min":5,"max":8},"precio": 1575},
+
+{"origen":"aeropuerto","destino":"margaritaville","rango":{"min":1,"max":4},"precio": 1050},
+{"origen":"aeropuerto","destino":"margaritaville","rango":{"min":5,"max":8},"precio": 1575},
+{"origen":"margaritaville","destino":"aeropuerto","rango":{"min":1,"max":4},"precio": 1050},
+{"origen":"margaritaville","destino":"aeropuerto","rango":{"min":5,"max":8},"precio": 1575},
+
+{"origen":"aeropuerto","destino":"desire1","rango":{"min":1,"max":4},"precio": 1050},
+{"origen":"aeropuerto","destino":"desire1","rango":{"min":5,"max":8},"precio": 1575},
+{"origen":"desire1","destino":"aeropuerto","rango":{"min":1,"max":4},"precio": 1050},
+{"origen":"desire1","destino":"aeropuerto","rango":{"min":5,"max":8},"precio": 1575},
+
+{"origen":"aeropuerto","destino":"secret","rango":{"min":1,"max":4},"precio": 1050},
+{"origen":"aeropuerto","destino":"secret","rango":{"min":5,"max":8},"precio": 1575},
+{"origen":"secret","destino":"aeropuerto","rango":{"min":1,"max":4},"precio": 1050},
+{"origen":"secret","destino":"aeropuerto","rango":{"min":5,"max":8},"precio": 1575},
+
+{"origen":"aeropuerto","destino":"palmar","rango":{"min":1,"max":4},"precio": 1050},
+{"origen":"aeropuerto","destino":"palmar","rango":{"min":5,"max":8},"precio": 1575},
+{"origen":"palmar","destino":"aeropuerto","rango":{"min":1,"max":4},"precio": 1050},
+{"origen":"palmar","destino":"aeropuerto","rango":{"min":5,"max":8},"precio": 1575},
+
+{"origen":"aeropuerto","destino":"hyatt","rango":{"min":1,"max":4},"precio": 1050},
+{"origen":"aeropuerto","destino":"hyatt","rango":{"min":5,"max":8},"precio": 1575},
+{"origen":"hyatt","destino":"aeropuerto","rango":{"min":1,"max":4},"precio": 1050},
+{"origen":"hyatt","destino":"aeropuerto","rango":{"min":5,"max":8},"precio": 1575},
+
+{"origen":"aeropuerto","destino":"ocean","rango":{"min":1,"max":4},"precio": 1050},
+{"origen":"aeropuerto","destino":"ocean","rango":{"min":5,"max":8},"precio": 1575},
+{"origen":"ocean","destino":"aeropuerto","rango":{"min":1,"max":4},"precio": 1050},
+{"origen":"ocean","destino":"aeropuerto","rango":{"min":5,"max":8},"precio": 1575},
+
+{"origen":"aeropuerto","destino":"dreams2","rango":{"min":1,"max":4},"precio": 1050},
+{"origen":"aeropuerto","destino":"dreams2","rango":{"min":5,"max":8},"precio": 1575},
+{"origen":"dreams2","destino":"aeropuerto","rango":{"min":1,"max":4},"precio": 1050},
+{"origen":"dreams2","destino":"aeropuerto","rango":{"min":5,"max":8},"precio": 1575},
+
+{"origen":"aeropuerto","destino":"excellent","rango":{"min":1,"max":4},"precio": 1050},
+{"origen":"aeropuerto","destino":"excellent","rango":{"min":5,"max":8},"precio": 1575},
+{"origen":"excellent","destino":"aeropuerto","rango":{"min":1,"max":4},"precio": 1050},
+{"origen":"excellent","destino":"aeropuerto","rango":{"min":5,"max":8},"precio": 1575},
+
+{"origen":"aeropuerto","destino":"dreams1","rango":{"min":1,"max":4},"precio": 1050},
+{"origen":"aeropuerto","destino":"dreams1","rango":{"min":5,"max":8},"precio": 1575},
+{"origen":"dreams1","destino":"aeropuerto","rango":{"min":1,"max":4},"precio": 1050},
+{"origen":"dreams1","destino":"aeropuerto","rango":{"min":5,"max":8},"precio": 1575},
+
+{"origen":"aeropuerto","destino":"the","rango":{"min":1,"max":4},"precio": 1080},
+{"origen":"aeropuerto","destino":"the","rango":{"min":5,"max":8},"precio": 1620},
+{"origen":"the","destino":"aeropuerto","rango":{"min":1,"max":4},"precio": 1080},
+{"origen":"the","destino":"aeropuerto","rango":{"min":5,"max":8},"precio": 1620},
+
+{"origen":"aeropuerto","destino":"dreams3","rango":{"min":1,"max":4},"precio": 1150},
+{"origen":"aeropuerto","destino":"dreams3","rango":{"min":5,"max":8},"precio": 1725},
+{"origen":"dreams3","destino":"aeropuerto","rango":{"min":1,"max":4},"precio": 1150},
+{"origen":"dreams3","destino":"aeropuerto","rango":{"min":5,"max":8},"precio": 1725},
+
+{"origen":"aeropuerto","destino":"el","rango":{"min":1,"max":4},"precio": 1150},
+{"origen":"aeropuerto","destino":"el","rango":{"min":5,"max":8},"precio": 1725},
+{"origen":"el","destino":"aeropuerto","rango":{"min":1,"max":4},"precio": 1150},
+{"origen":"el","destino":"aeropuerto","rango":{"min":5,"max":8},"precio": 1725},
+
+{"origen":"aeropuerto","destino":"ventus","rango":{"min":1,"max":4},"precio": 1200},
+{"origen":"aeropuerto","destino":"ventus","rango":{"min":5,"max":8},"precio": 1680},
+{"origen":"ventus","destino":"aeropuerto","rango":{"min":1,"max":4},"precio": 1200},
+{"origen":"ventus","destino":"aeropuerto","rango":{"min":5,"max":8},"precio": 1680},
+
+{"origen":"aeropuerto","destino":"nic","rango":{"min":1,"max":4},"precio": 1200},
+{"origen":"aeropuerto","destino":"nic","rango":{"min":5,"max":8},"precio": 1680},
+{"origen":"nic","destino":"aeropuerto","rango":{"min":1,"max":4},"precio": 1200},
+{"origen":"nic","destino":"aeropuerto","rango":{"min":5,"max":8},"precio": 1680},
+
+{"origen":"aeropuerto","destino":"gen","rango":{"min":1,"max":4},"precio": 1200},
+{"origen":"aeropuerto","destino":"gen","rango":{"min":5,"max":8},"precio": 1680},
+{"origen":"gen","destino":"aeropuerto","rango":{"min":1,"max":4},"precio": 1200},
+{"origen":"gen","destino":"aeropuerto","rango":{"min":5,"max":8},"precio": 1680},
+
+{"origen":"aeropuerto","destino":"eld","rango":{"min":1,"max":4},"precio": 1200},
+{"origen":"aeropuerto","destino":"eld","rango":{"min":5,"max":8},"precio": 1680},
+{"origen":"eld","destino":"aeropuerto","rango":{"min":1,"max":4},"precio": 1200},
+{"origen":"eld","destino":"aeropuerto","rango":{"min":5,"max":8},"precio": 1680},
+
+{"origen":"aeropuerto","destino":"garza","rango":{"min":1,"max":4},"precio": 1200},
+{"origen":"aeropuerto","destino":"garza","rango":{"min":5,"max":8},"precio": 1680},
+{"origen":"garza","destino":"aeropuerto","rango":{"min":1,"max":4},"precio": 1200},
+{"origen":"garza","destino":"aeropuerto","rango":{"min":5,"max":8},"precio": 1680},
+
+{"origen":"aeropuerto","destino":"villa","rango":{"min":1,"max":4},"precio": 1200},
+{"origen":"aeropuerto","destino":"villa","rango":{"min":5,"max":8},"precio": 1680},
+{"origen":"villa","destino":"aeropuerto","rango":{"min":1,"max":4},"precio": 1200},
+{"origen":"villa","destino":"aeropuerto","rango":{"min":5,"max":8},"precio": 1680},
+
+{"origen":"aeropuerto","destino":"atelier","rango":{"min":1,"max":4},"precio": 1200},
+{"origen":"aeropuerto","destino":"atelier","rango":{"min":5,"max":8},"precio": 1680},
+{"origen":"atelier","destino":"aeropuerto","rango":{"min":1,"max":4},"precio": 1200},
+{"origen":"atelier","destino":"aeropuerto","rango":{"min":5,"max":8},"precio": 1680},
+
+{"origen":"aeropuerto","destino":"sls","rango":{"min":1,"max":4},"precio": 1200},
+{"origen":"aeropuerto","destino":"sls","rango":{"min":5,"max":8},"precio": 1680},
+{"origen":"sls","destino":"aeropuerto","rango":{"min":1,"max":4},"precio": 1200},
+{"origen":"sls","destino":"aeropuerto","rango":{"min":5,"max":8},"precio": 1680},
+
+{"origen":"aeropuerto","destino":"laamada","rango":{"min":1,"max":4},"precio": 1200},
+{"origen":"aeropuerto","destino":"laamada","rango":{"min":5,"max":8},"precio": 1680},
+{"origen":"laamada","destino":"aeropuerto","rango":{"min":1,"max":4},"precio": 1200},
+{"origen":"laamada","destino":"aeropuerto","rango":{"min":5,"max":8},"precio": 1680},
+
+{"origen":"aeropuerto","destino":"exc","rango":{"min":1,"max":4},"precio": 1200},
+{"origen":"aeropuerto","destino":"exc","rango":{"min":5,"max":8},"precio": 1680},
+{"origen":"exc","destino":"aeropuerto","rango":{"min":1,"max":4},"precio": 1200},
+{"origen":"exc","destino":"aeropuerto","rango":{"min":5,"max":8},"precio": 1680},
+
+{"origen":"aeropuerto","destino":"secrets2","rango":{"min":1,"max":4},"precio": 1200},
+{"origen":"aeropuerto","destino":"secrets2","rango":{"min":5,"max":8},"precio": 1680},
+{"origen":"secrets2","destino":"aeropuerto","rango":{"min":1,"max":4},"precio": 1200},
+{"origen":"secrets2","destino":"aeropuerto","rango":{"min":5,"max":8},"precio": 1680},
+
+{"origen":"aeropuerto","destino":"dreas4","rango":{"min":1,"max":4},"precio": 1200},
+{"origen":"aeropuerto","destino":"dreas4","rango":{"min":5,"max":8},"precio": 1680},
+{"origen":"dreas4","destino":"aeropuerto","rango":{"min":1,"max":4},"precio": 1200},
+{"origen":"dreas4","destino":"aeropuerto","rango":{"min":5,"max":8},"precio": 1680},
+
+{"origen":"aeropuerto","destino":"val","rango":{"min":1,"max":4},"precio": 1160},
+{"origen":"aeropuerto","destino":"val","rango":{"min":5,"max":8},"precio": 1740},
+{"origen":"val","destino":"aeropuerto","rango":{"min":1,"max":4},"precio": 1160},
+{"origen":"val","destino":"aeropuerto","rango":{"min":5,"max":8},"precio": 1740},
+
+{"origen":"aeropuerto","destino":"vid","rango":{"min":1,"max":4},"precio": 1160},
+{"origen":"aeropuerto","destino":"vid","rango":{"min":5,"max":8},"precio": 1740},
+{"origen":"vid","destino":"aeropuerto","rango":{"min":1,"max":4},"precio": 1160},
+{"origen":"vid","destino":"aeropuerto","rango":{"min":5,"max":8},"precio": 1740},
+
+{"origen":"aeropuerto","destino":"iber","rango":{"min":1,"max":4},"precio": 1160},
+{"origen":"aeropuerto","destino":"iber","rango":{"min":5,"max":8},"precio": 1740},
+{"origen":"iber","destino":"aeropuerto","rango":{"min":1,"max":4},"precio": 1160},
+{"origen":"iber","destino":"aeropuerto","rango":{"min":5,"max":8},"precio": 1740},
+
+{"origen":"aeropuerto","destino":"secrets3","rango":{"min":1,"max":4},"precio": 1160},
+{"origen":"aeropuerto","destino":"secrets3","rango":{"min":5,"max":8},"precio": 1740},
+{"origen":"secrets3","destino":"aeropuerto","rango":{"min":1,"max":4},"precio": 1160},
+{"origen":"secrets3","destino":"aeropuerto","rango":{"min":5,"max":8},"precio": 1740},
+
+{"origen":"aeropuerto","destino":"chable","rango":{"min":1,"max":4},"precio": 1160},
+{"origen":"aeropuerto","destino":"chable","rango":{"min":5,"max":8},"precio": 1740},
+{"origen":"chable","destino":"aeropuerto","rango":{"min":1,"max":4},"precio": 1160},
+{"origen":"chable","destino":"aeropuerto","rango":{"min":5,"max":8},"precio": 1740},
+
+{"origen":"aeropuerto","destino":"maroma","rango":{"min":1,"max":4},"precio": 1160},
+{"origen":"aeropuerto","destino":"maroma","rango":{"min":5,"max":8},"precio": 1740},
+{"origen":"maroma","destino":"aeropuerto","rango":{"min":1,"max":4},"precio": 1160},
+{"origen":"maroma","destino":"aeropuerto","rango":{"min":5,"max":8},"precio": 1740},
+
+{"origen":"aeropuerto","destino":"catalonia","rango":{"min":1,"max":4},"precio": 1160},
+{"origen":"aeropuerto","destino":"catalonia","rango":{"min":5,"max":8},"precio": 1740},
+{"origen":"catalonia","destino":"aeropuerto","rango":{"min":1,"max":4},"precio": 1160},
+{"origen":"catalonia","destino":"aeropuerto","rango":{"min":5,"max":8},"precio": 1740},
+
+{"origen":"aeropuerto","destino":"dorado","rango":{"min":1,"max":4},"precio": 1160},
+{"origen":"aeropuerto","destino":"dorado","rango":{"min":5,"max":8},"precio": 1740},
+{"origen":"dorado","destino":"aeropuerto","rango":{"min":1,"max":4},"precio": 1160},
+{"origen":"dorado","destino":"aeropuerto","rango":{"min":5,"max":8},"precio": 1740},
+
+{"origen":"aeropuerto","destino":"st","rango":{"min":1,"max":4},"precio": 1450},
+{"origen":"aeropuerto","destino":"st","rango":{"min":5,"max":8},"precio": 2175},
+{"origen":"st","destino":"aeropuerto","rango":{"min":1,"max":4},"precio": 1450},
+{"origen":"st","destino":"aeropuerto","rango":{"min":5,"max":8},"precio": 2175},
+
+{"origen":"aeropuerto","destino":"edition","rango":{"min":1,"max":4},"precio": 1450},
+{"origen":"aeropuerto","destino":"edition","rango":{"min":5,"max":8},"precio": 2175},
+{"origen":"edition","destino":"aeropuerto","rango":{"min":1,"max":4},"precio": 1450},
+{"origen":"edition","destino":"aeropuerto","rango":{"min":5,"max":8},"precio": 2175},
+
+{"origen":"aeropuerto","destino":"etereo","rango":{"min":1,"max":4},"precio": 1450},
+{"origen":"aeropuerto","destino":"etereo","rango":{"min":5,"max":8},"precio": 2175},
+{"origen":"etereo","destino":"aeropuerto","rango":{"min":1,"max":4},"precio": 1160},
+{"origen":"etereo","destino":"aeropuerto","rango":{"min":5,"max":8},"precio": 2175},
+
+{"origen":"aeropuerto","destino":"hacienda","rango":{"min":1,"max":4},"precio": 1500},
+{"origen":"aeropuerto","destino":"hacienda","rango":{"min":5,"max":8},"precio": 2250},
+{"origen":"hacienda","destino":"aeropuerto","rango":{"min":1,"max":4},"precio": 1500},
+{"origen":"hacienda","destino":"aeropuerto","rango":{"min":5,"max":8},"precio": 2250},
+
+{"origen":"aeropuerto","destino":"blue1","rango":{"min":1,"max":4},"precio": 1500},
+{"origen":"aeropuerto","destino":"blue1","rango":{"min":5,"max":8},"precio": 2250},
+{"origen":"blue1","destino":"aeropuerto","rango":{"min":1,"max":4},"precio": 1500},
+{"origen":"blue1","destino":"aeropuerto","rango":{"min":5,"max":8},"precio": 2250},
+
+{"origen":"aeropuerto","destino":"trs1","rango":{"min":1,"max":4},"precio": 1600},
+{"origen":"aeropuerto","destino":"trs1","rango":{"min":5,"max":8},"precio": 2400},
+{"origen":"trs1","destino":"aeropuerto","rango":{"min":1,"max":4},"precio": 1600},
+{"origen":"trs1","destino":"aeropuerto","rango":{"min":5,"max":8},"precio": 2400},
+
+{"origen":"aeropuerto","destino":"grand1","rango":{"min":1,"max":4},"precio": 1600},
+{"origen":"aeropuerto","destino":"grand1","rango":{"min":5,"max":8},"precio": 2400},
+{"origen":"grand1","destino":"aeropuerto","rango":{"min":1,"max":4},"precio": 1600},
+{"origen":"grand1","destino":"aeropuerto","rango":{"min":5,"max":8},"precio": 2400},
+
+{"origen":"aeropuerto","destino":"riu1","rango":{"min":1,"max":4},"precio": 1600},
+{"origen":"aeropuerto","destino":"riu1","rango":{"min":5,"max":8},"precio": 2400},
+{"origen":"riu1","destino":"aeropuerto","rango":{"min":1,"max":4},"precio": 1600},
+{"origen":"riu1","destino":"aeropuerto","rango":{"min":5,"max":8},"precio": 2400},
+
+{"origen":"aeropuerto","destino":"majestic","rango":{"min":1,"max":4},"precio": 1600},
+{"origen":"aeropuerto","destino":"majestic","rango":{"min":5,"max":8},"precio": 2400},
+{"origen":"majestic","destino":"aeropuerto","rango":{"min":1,"max":4},"precio": 1600},
+{"origen":"majestic","destino":"aeropuerto","rango":{"min":5,"max":8},"precio": 2400},
+
+{"origen":"aeropuerto","destino":"catalonia1","rango":{"min":1,"max":4},"precio": 1600},
+{"origen":"aeropuerto","destino":"catalonia1","rango":{"min":5,"max":8},"precio": 2400},
+{"origen":"catalonia1","destino":"aeropuerto","rango":{"min":1,"max":4},"precio": 1600},
+{"origen":"catalonia1","destino":"aeropuerto","rango":{"min":5,"max":8},"precio": 2400},
+
+{"origen":"aeropuerto","destino":"ocean1","rango":{"min":1,"max":4},"precio": 1600},
+{"origen":"aeropuerto","destino":"ocean1","rango":{"min":5,"max":8},"precio": 2400},
+{"origen":"ocean1","destino":"aeropuerto","rango":{"min":1,"max":4},"precio": 1600},
+{"origen":"ocean1","destino":"aeropuerto","rango":{"min":5,"max":8},"precio": 2400},
+
+{"origen":"aeropuerto","destino":"planet1","rango":{"min":1,"max":4},"precio": 1600},
+{"origen":"aeropuerto","destino":"planet1","rango":{"min":5,"max":8},"precio": 2400},
+{"origen":"planet1","destino":"aeropuerto","rango":{"min":1,"max":4},"precio": 1600},
+{"origen":"planet1","destino":"aeropuerto","rango":{"min":5,"max":8},"precio": 2400},
+
+{"origen":"aeropuerto","destino":"secret4","rango":{"min":1,"max":4},"precio": 1600},
+{"origen":"aeropuerto","destino":"secret4","rango":{"min":5,"max":8},"precio": 2400},
+{"origen":"secret4","destino":"aeropuerto","rango":{"min":1,"max":4},"precio": 1600},
+{"origen":"secret4","destino":"aeropuerto","rango":{"min":5,"max":8},"precio": 2400},
+
+{"origen":"aeropuerto","destino":"riu3","rango":{"min":1,"max":4},"precio": 1600},
+{"origen":"aeropuerto","destino":"riu3","rango":{"min":5,"max":8},"precio": 2400},
+{"origen":"riu3","destino":"aeropuerto","rango":{"min":1,"max":4},"precio": 1600},
+{"origen":"riu3","destino":"aeropuerto","rango":{"min":5,"max":8},"precio": 2400},
+
+{"origen":"aeropuerto","destino":"riu4","rango":{"min":1,"max":4},"precio": 1600},
+{"origen":"aeropuerto","destino":"riu4","rango":{"min":5,"max":8},"precio": 2400},
+{"origen":"riu4","destino":"aeropuerto","rango":{"min":1,"max":4},"precio": 1600},
+{"origen":"riu4","destino":"aeropuerto","rango":{"min":5,"max":8},"precio": 2400},
+
+{"origen":"aeropuerto","destino":"ocean3","rango":{"min":1,"max":4},"precio": 1500},
+{"origen":"aeropuerto","destino":"ocean3","rango":{"min":5,"max":8},"precio": 2250},
+{"origen":"ocean3","destino":"aeropuerto","rango":{"min":1,"max":4},"precio": 1500},
+{"origen":"ocean3","destino":"aeropuerto","rango":{"min":5,"max":8},"precio": 2250},
+
+{"origen":"aeropuerto","destino":"hyatt1","rango":{"min":1,"max":4},"precio": 1650},
+{"origen":"aeropuerto","destino":"hyatt1","rango":{"min":5,"max":8},"precio": 2475},
+{"origen":"hyatt1","destino":"aeropuerto","rango":{"min":1,"max":4},"precio": 1650},
+{"origen":"hyatt1","destino":"aeropuerto","rango":{"min":5,"max":8},"precio": 2475},
+
+{"origen":"aeropuerto","destino":"blue3","rango":{"min":1,"max":4},"precio": 1650},
+{"origen":"aeropuerto","destino":"blue3","rango":{"min":5,"max":8},"precio": 2475},
+{"origen":"blue3","destino":"aeropuerto","rango":{"min":1,"max":4},"precio": 1650},
+{"origen":"blue3","destino":"aeropuerto","rango":{"min":5,"max":8},"precio": 2475},
+
+{"origen":"aeropuerto","destino":"fairmont1","rango":{"min":1,"max":4},"precio": 1650},
+{"origen":"aeropuerto","destino":"fairmont1","rango":{"min":5,"max":8},"precio": 2475},
+{"origen":"fairmont1","destino":"aeropuerto","rango":{"min":1,"max":4},"precio": 1650},
+{"origen":"fairmont1","destino":"aeropuerto","rango":{"min":5,"max":8},"precio": 2475},
+
+{"origen":"aeropuerto","destino":"banyan2","rango":{"min":1,"max":4},"precio": 1650},
+{"origen":"aeropuerto","destino":"banyan2","rango":{"min":5,"max":8},"precio": 2475},
+{"origen":"banyan2","destino":"aeropuerto","rango":{"min":1,"max":4},"precio": 1650},
+{"origen":"banyan2","destino":"aeropuerto","rango":{"min":5,"max":8},"precio": 2475},
+
+{"origen":"aeropuerto","destino":"rose","rango":{"min":1,"max":4},"precio": 1650},
+{"origen":"aeropuerto","destino":"rose","rango":{"min":5,"max":8},"precio": 2475},
+{"origen":"rose","destino":"aeropuerto","rango":{"min":1,"max":4},"precio": 1650},
+{"origen":"rose","destino":"aeropuerto","rango":{"min":5,"max":8},"precio": 2475},
+
+{"origen":"aeropuerto","destino":"andaz","rango":{"min":1,"max":4},"precio": 1650},
+{"origen":"aeropuerto","destino":"andaz","rango":{"min":5,"max":8},"precio": 2475},
+{"origen":"andaz","destino":"aeropuerto","rango":{"min":1,"max":4},"precio": 1650},
+{"origen":"andaz","destino":"aeropuerto","rango":{"min":5,"max":8},"precio": 2475},
+
+{"origen":"aeropuerto","destino":"grand4","rango":{"min":1,"max":4},"precio": 1650},
+{"origen":"aeropuerto","destino":"grand4","rango":{"min":5,"max":8},"precio": 2475},
+{"origen":"grand4","destino":"aeropuerto","rango":{"min":1,"max":4},"precio": 1650},
+{"origen":"grand4","destino":"aeropuerto","rango":{"min":5,"max":8},"precio": 2475},
+
+{"origen":"aeropuerto","destino":"grand2","rango":{"min":1,"max":4},"precio": 1650},
+{"origen":"aeropuerto","destino":"grand2","rango":{"min":5,"max":8},"precio": 2475},
+{"origen":"grand2","destino":"aeropuerto","rango":{"min":1,"max":4},"precio": 1650},
+{"origen":"grand2","destino":"aeropuerto","rango":{"min":5,"max":8},"precio": 2475},
+
+{"origen":"aeropuerto","destino":"platinum","rango":{"min":1,"max":4},"precio": 1650},
+{"origen":"aeropuerto","destino":"platinum","rango":{"min":5,"max":8},"precio": 2475},
+{"origen":"platinum","destino":"aeropuerto","rango":{"min":1,"max":4},"precio": 1650},
+{"origen":"platinum","destino":"aeropuerto","rango":{"min":5,"max":8},"precio": 2475},
+
+{"origen":"aeropuerto","destino":"ocean2","rango":{"min":1,"max":4},"precio": 1650},
+{"origen":"aeropuerto","destino":"ocean2","rango":{"min":5,"max":8},"precio": 2475},
+{"origen":"ocean2","destino":"aeropuerto","rango":{"min":1,"max":4},"precio": 1650},
+{"origen":"ocean2","destino":"aeropuerto","rango":{"min":5,"max":8},"precio": 2475},
+
+{"origen":"aeropuerto","destino":"viceroy","rango":{"min":1,"max":4},"precio": 1650},
+{"origen":"aeropuerto","destino":"viceroy","rango":{"min":5,"max":8},"precio": 2475},
+{"origen":"viceroy","destino":"aeropuerto","rango":{"min":1,"max":4},"precio": 1650},
+{"origen":"viceroy","destino":"aeropuerto","rango":{"min":5,"max":8},"precio": 2475},
+
+{"origen":"aeropuerto","destino":"sandos1","rango":{"min":1,"max":4},"precio": 1650},
+{"origen":"aeropuerto","destino":"sandos1","rango":{"min":5,"max":8},"precio": 2475},
+{"origen":"sandos1","destino":"aeropuerto","rango":{"min":1,"max":4},"precio": 1650},
+{"origen":"sandos1","destino":"aeropuerto","rango":{"min":5,"max":8},"precio": 2475},
+
+{"origen":"aeropuerto","destino":"secret1","rango":{"min":1,"max":4},"precio": 1650},
+{"origen":"aeropuerto","destino":"secret1","rango":{"min":5,"max":8},"precio": 2475},
+{"origen":"secret1","destino":"aeropuerto","rango":{"min":1,"max":4},"precio": 1650},
+{"origen":"secret1","destino":"aeropuerto","rango":{"min":5,"max":8},"precio": 2475},
+
+{"origen":"aeropuerto","destino":"mareaazul1","rango":{"min":1,"max":4},"precio": 1600},
+{"origen":"aeropuerto","destino":"mareaazul1","rango":{"min":5,"max":8},"precio": 2400},
+{"origen":"mareaazul1","destino":"aeropuerto","rango":{"min":1,"max":4},"precio": 1600},
+{"origen":"mareaazul1","destino":"aeropuerto","rango":{"min":5,"max":8},"precio": 2400},
+
+{"origen":"aeropuerto","destino":"paradisus1","rango":{"min":1,"max":4},"precio": 1600},
+{"origen":"aeropuerto","destino":"paradisus1","rango":{"min":5,"max":8},"precio": 2400},
+{"origen":"paradisus1","destino":"aeropuerto","rango":{"min":1,"max":4},"precio": 1600},
+{"origen":"paradisus1","destino":"aeropuerto","rango":{"min":5,"max":8},"precio": 2400},
+
+{"origen":"aeropuerto","destino":"riviera","rango":{"min":1,"max":4},"precio": 1600},
+{"origen":"aeropuerto","destino":"riviera","rango":{"min":5,"max":8},"precio": 2400},
+{"origen":"riviera","destino":"aeropuerto","rango":{"min":1,"max":4},"precio": 1600},
+{"origen":"riviera","destino":"aeropuerto","rango":{"min":5,"max":8},"precio": 2400},
+
+{"origen":"aeropuerto","destino":"posada","rango":{"min":1,"max":4},"precio": 1600},
+{"origen":"aeropuerto","destino":"posada","rango":{"min":5,"max":8},"precio": 2400},
+{"origen":"posada","destino":"aeropuerto","rango":{"min":1,"max":4},"precio": 1600},
+{"origen":"posada","destino":"aeropuerto","rango":{"min":5,"max":8},"precio": 2400},
+
+{"origen":"aeropuerto","destino":"aldea","rango":{"min":1,"max":4},"precio": 1600},
+{"origen":"aeropuerto","destino":"aldea","rango":{"min":5,"max":8},"precio": 2400},
+{"origen":"aldea","destino":"aeropuerto","rango":{"min":1,"max":4},"precio": 1600},
+{"origen":"aldea","destino":"aeropuerto","rango":{"min":5,"max":8},"precio": 2400},
+
+{"origen":"aeropuerto","destino":"fiesta3","rango":{"min":1,"max":4},"precio": 1600},
+{"origen":"aeropuerto","destino":"fiesta3","rango":{"min":5,"max":8},"precio": 2400},
+{"origen":"fiesta3","destino":"aeropuerto","rango":{"min":1,"max":4},"precio": 1600},
+{"origen":"fiesta3","destino":"aeropuerto","rango":{"min":5,"max":8},"precio": 2400},
+
+{"origen":"aeropuerto","destino":"kavia","rango":{"min":1,"max":4},"precio": 1600},
+{"origen":"aeropuerto","destino":"kavia","rango":{"min":5,"max":8},"precio": 2400},
+{"origen":"kavia","destino":"aeropuerto","rango":{"min":1,"max":4},"precio": 1600},
+{"origen":"kavia","destino":"aeropuerto","rango":{"min":5,"max":8},"precio": 2400},
+
+{"origen":"aeropuerto","destino":"cruz","rango":{"min":1,"max":4},"precio": 1600},
+{"origen":"aeropuerto","destino":"cruz","rango":{"min":5,"max":8},"precio": 2400},
+{"origen":"cruz","destino":"aeropuerto","rango":{"min":1,"max":4},"precio": 1600},
+{"origen":"cruz","destino":"aeropuerto","rango":{"min":5,"max":8},"precio": 2400},
+
+{"origen":"aeropuerto","destino":"oceana","rango":{"min":1,"max":4},"precio": 1600},
+{"origen":"aeropuerto","destino":"oceana","rango":{"min":5,"max":8},"precio": 2400},
+{"origen":"oceana","destino":"aeropuerto","rango":{"min":1,"max":4},"precio": 1600},
+{"origen":"oceana","destino":"aeropuerto","rango":{"min":5,"max":8},"precio": 2400},
+
+{"origen":"aeropuerto","destino":"the3","rango":{"min":1,"max":4},"precio": 1600},
+{"origen":"aeropuerto","destino":"the3","rango":{"min":5,"max":8},"precio": 2400},
+{"origen":"the3","destino":"aeropuerto","rango":{"min":1,"max":4},"precio": 1600},
+{"origen":"the3","destino":"aeropuerto","rango":{"min":5,"max":8},"precio": 2400},
+
+{"origen":"aeropuerto","destino":"grand6","rango":{"min":1,"max":4},"precio": 1600},
+{"origen":"aeropuerto","destino":"grand6","rango":{"min":5,"max":8},"precio": 2400},
+{"origen":"grand6","destino":"aeropuerto","rango":{"min":1,"max":4},"precio": 1600},
+{"origen":"grand6","destino":"aeropuerto","rango":{"min":5,"max":8},"precio": 2400},
+
+{"origen":"aeropuerto","destino":"serenuty","rango":{"min":1,"max":4},"precio": 1600},
+{"origen":"aeropuerto","destino":"serenuty","rango":{"min":5,"max":8},"precio": 2400},
+{"origen":"serenuty","destino":"aeropuerto","rango":{"min":1,"max":4},"precio": 1600},
+{"origen":"serenuty","destino":"aeropuerto","rango":{"min":5,"max":8},"precio": 2400},
+
+{"origen":"aeropuerto","destino":"wyndham","rango":{"min":1,"max":4},"precio": 1600},
+{"origen":"aeropuerto","destino":"wyndham","rango":{"min":5,"max":8},"precio": 2400},
+{"origen":"wyndham","destino":"aeropuerto","rango":{"min":1,"max":4},"precio": 1600},
+{"origen":"wyndham","destino":"aeropuerto","rango":{"min":5,"max":8},"precio": 2400},
+
+{"origen":"aeropuerto","destino":"hyatt5","rango":{"min":1,"max":4},"precio": 1600},
+{"origen":"aeropuerto","destino":"hyatt5","rango":{"min":5,"max":8},"precio": 2400},
+{"origen":"hyatt5","destino":"aeropuerto","rango":{"min":1,"max":4},"precio": 1600},
+{"origen":"hyatt5","destino":"aeropuerto","rango":{"min":5,"max":8},"precio": 2400},
+
+{"origen":"aeropuerto","destino":"holidY","rango":{"min":1,"max":4},"precio": 1600},
+{"origen":"aeropuerto","destino":"holidY","rango":{"min":5,"max":8},"precio": 2400},
+{"origen":"holidY","destino":"aeropuerto","rango":{"min":1,"max":4},"precio": 1600},
+{"origen":"holidY","destino":"aeropuerto","rango":{"min":5,"max":8},"precio": 2400},
+
+{"origen":"aeropuerto","destino":"CARIBEAN1","rango":{"min":1,"max":4},"precio": 1600},
+{"origen":"aeropuerto","destino":"CARIBEAN1","rango":{"min":5,"max":8},"precio": 2400},
+{"origen":"CARIBEAN1","destino":"aeropuerto","rango":{"min":1,"max":4},"precio": 1600},
+{"origen":"CARIBEAN1","destino":"aeropuerto","rango":{"min":5,"max":8},"precio": 2400},
+
+{"origen":"aeropuerto","destino":"the4","rango":{"min":1,"max":4},"precio": 1600},
+{"origen":"aeropuerto","destino":"the4","rango":{"min":5,"max":8},"precio": 2400},
+{"origen":"the4","destino":"aeropuerto","rango":{"min":1,"max":4},"precio": 1600},
+{"origen":"the4","destino":"aeropuerto","rango":{"min":5,"max":8},"precio": 2400},
+
+{"origen":"aeropuerto","destino":"hacienda33","rango":{"min":1,"max":4},"precio": 1600},
+{"origen":"aeropuerto","destino":"hacienda33","rango":{"min":5,"max":8},"precio": 2400},
+{"origen":"hacienda33","destino":"aeropuerto","rango":{"min":1,"max":4},"precio": 1600},
+{"origen":"hacienda33","destino":"aeropuerto","rango":{"min":5,"max":8},"precio": 2400},
+
+{"origen":"aeropuerto","destino":"nautilus","rango":{"min":1,"max":4},"precio": 1600},
+{"origen":"aeropuerto","destino":"nautilus","rango":{"min":5,"max":8},"precio": 2400},
+{"origen":"nautilus","destino":"aeropuerto","rango":{"min":1,"max":4},"precio": 1600},
+{"origen":"nautilus","destino":"aeropuerto","rango":{"min":5,"max":8},"precio": 2400},
+
+{"origen":"aeropuerto","destino":"mahekal","rango":{"min":1,"max":4},"precio": 1600},
+{"origen":"aeropuerto","destino":"mahekal","rango":{"min":5,"max":8},"precio": 2400},
+{"origen":"mahekal","destino":"aeropuerto","rango":{"min":1,"max":4},"precio": 1600},
+{"origen":"mahekal","destino":"aeropuerto","rango":{"min":5,"max":8},"precio": 2400},
+
+{"origen":"aeropuerto","destino":"paradisus2","rango":{"min":1,"max":4},"precio": 1600},
+{"origen":"aeropuerto","destino":"paradisus2","rango":{"min":5,"max":8},"precio": 2400},
+{"origen":"paradisus2","destino":"aeropuerto","rango":{"min":1,"max":4},"precio": 1600},
+{"origen":"paradisus2","destino":"aeropuerto","rango":{"min":5,"max":8},"precio": 2400},
+
+{"origen":"aeropuerto","destino":"ferry","rango":{"min":1,"max":4},"precio": 1650},
+{"origen":"aeropuerto","destino":"ferry","rango":{"min":5,"max":8},"precio": 2475},
+{"origen":"ferry","destino":"aeropuerto","rango":{"min":1,"max":4},"precio": 1650},
+{"origen":"ferry","destino":"aeropuerto","rango":{"min":5,"max":8},"precio": 2475},
+
+{"origen":"aeropuerto","destino":"hotel4","rango":{"min":1,"max":4},"precio": 1700},
+{"origen":"aeropuerto","destino":"hotel4","rango":{"min":5,"max":8},"precio": 2550},
+{"origen":"hotel4","destino":"aeropuerto","rango":{"min":1,"max":4},"precio": 1700},
+{"origen":"hotel4","destino":"aeropuerto","rango":{"min":5,"max":8},"precio": 2550},
+
+{"origen":"aeropuerto","destino":"hotel5","rango":{"min":1,"max":4},"precio": 1700},
+{"origen":"aeropuerto","destino":"hotel5","rango":{"min":5,"max":8},"precio": 2550},
+{"origen":"hotel5","destino":"aeropuerto","rango":{"min":1,"max":4},"precio": 1700},
+{"origen":"hotel5","destino":"aeropuerto","rango":{"min":5,"max":8},"precio": 2550},
+
+{"origen":"aeropuerto","destino":"hotel6","rango":{"min":1,"max":4},"precio": 1700},
+{"origen":"aeropuerto","destino":"hotel6","rango":{"min":5,"max":8},"precio": 2550},
+{"origen":"hotel6","destino":"aeropuerto","rango":{"min":1,"max":4},"precio": 1700},
+{"origen":"hotel6","destino":"aeropuerto","rango":{"min":5,"max":8},"precio": 2550},
+
+{"origen":"aeropuerto","destino":"hotel7","rango":{"min":1,"max":4},"precio": 1700},
+{"origen":"aeropuerto","destino":"hotel7","rango":{"min":5,"max":8},"precio": 2550},
+{"origen":"hotel7","destino":"aeropuerto","rango":{"min":1,"max":4},"precio": 1700},
+{"origen":"hotel7","destino":"aeropuerto","rango":{"min":5,"max":8},"precio": 2550},
+
+{"origen":"aeropuerto","destino":"hotel8","rango":{"min":1,"max":4},"precio": 1700},
+{"origen":"aeropuerto","destino":"hotel8","rango":{"min":5,"max":8},"precio": 2550},
+{"origen":"hotel8","destino":"aeropuerto","rango":{"min":1,"max":4},"precio": 1700},
+{"origen":"hotel8","destino":"aeropuerto","rango":{"min":5,"max":8},"precio": 2550},
+
+{"origen":"aeropuerto","destino":"hotel9","rango":{"min":1,"max":4},"precio": 1700},
+{"origen":"aeropuerto","destino":"hotel9","rango":{"min":5,"max":8},"precio": 2550},
+{"origen":"hotel9","destino":"aeropuerto","rango":{"min":1,"max":4},"precio": 1700},
+{"origen":"hotel9","destino":"aeropuerto","rango":{"min":5,"max":8},"precio": 2550},
+
+{"origen":"aeropuerto","destino":"hotel10","rango":{"min":1,"max":4},"precio": 1700},
+{"origen":"aeropuerto","destino":"hotel10","rango":{"min":5,"max":8},"precio": 2550},
+{"origen":"hotel10","destino":"aeropuerto","rango":{"min":1,"max":4},"precio": 1700},
+{"origen":"hotel10","destino":"aeropuerto","rango":{"min":5,"max":8},"precio": 2550},
+
+{"origen":"aeropuerto","destino":"xcaret","rango":{"min":1,"max":4},"precio": 1750},
+{"origen":"aeropuerto","destino":"xcaret","rango":{"min":5,"max":8},"precio": 2625},
+{"origen":"xcaret","destino":"aeropuerto","rango":{"min":1,"max":4},"precio": 1750},
+{"origen":"xcaret","destino":"aeropuerto","rango":{"min":5,"max":8},"precio": 2625},
+
+{"origen":"aeropuerto","destino":"xcaret1","rango":{"min":1,"max":4},"precio": 1750},
+{"origen":"aeropuerto","destino":"xcaret1","rango":{"min":5,"max":8},"precio": 2625},
+{"origen":"xcaret1","destino":"aeropuerto","rango":{"min":1,"max":4},"precio": 1750},
+{"origen":"xcaret1","destino":"aeropuerto","rango":{"min":5,"max":8},"precio": 2625},
+
+{"origen":"aeropuerto","destino":"xcaret2","rango":{"min":1,"max":4},"precio": 1750},
+{"origen":"aeropuerto","destino":"xcaret2","rango":{"min":5,"max":8},"precio": 2625},
+{"origen":"xcaret2","destino":"aeropuerto","rango":{"min":1,"max":4},"precio": 1750},
+{"origen":"xcaret2","destino":"aeropuerto","rango":{"min":5,"max":8},"precio": 2625},
+
+{"origen":"aeropuerto","destino":"dreams5","rango":{"min":1,"max":4},"precio": 1800},
+{"origen":"aeropuerto","destino":"dreams5","rango":{"min":5,"max":8},"precio": 2700},
+{"origen":"dreams5","destino":"aeropuerto","rango":{"min":1,"max":4},"precio": 1800},
+{"origen":"dreams","destino":"aeropuerto","rango":{"min":5,"max":8},"precio": 2700},
+
+{"origen":"aeropuerto","destino":"catalonia2","rango":{"min":1,"max":4},"precio": 1800},
+{"origen":"aeropuerto","destino":"catalonia2","rango":{"min":5,"max":8},"precio": 2700},
+{"origen":"catalonia2","destino":"aeropuerto","rango":{"min":1,"max":4},"precio": 1800},
+{"origen":"catalonia2","destino":"aeropuerto","rango":{"min":5,"max":8},"precio": 2700},
+
+{"origen":"aeropuerto","destino":"escencia","rango":{"min":1,"max":4},"precio": 1800},
+{"origen":"aeropuerto","destino":"escencia","rango":{"min":5,"max":8},"precio": 2700},
+{"origen":"escencia","destino":"aeropuerto","rango":{"min":1,"max":4},"precio": 1800},
+{"origen":"escencia","destino":"aeropuerto","rango":{"min":5,"max":8},"precio": 2700},
+
+{"origen":"aeropuerto","destino":"puerto","rango":{"min":1,"max":4},"precio": 1800},
+{"origen":"aeropuerto","destino":"puerto","rango":{"min":5,"max":8},"precio": 2700},
+{"origen":"puerto","destino":"aeropuerto","rango":{"min":1,"max":4},"precio": 1800},
+{"origen":"puerto","destino":"aeropuerto","rango":{"min":5,"max":8},"precio": 2700},
+
+{"origen":"aeropuerto","destino":"hard1","rango":{"min":1,"max":4},"precio": 1800},
+{"origen":"aeropuerto","destino":"hard1","rango":{"min":5,"max":8},"precio": 2700},
+{"origen":"hard1","destino":"aeropuerto","rango":{"min":1,"max":4},"precio": 1800},
+{"origen":"hard1","destino":"aeropuerto","rango":{"min":5,"max":8},"precio": 2700},
+
+{"origen":"aeropuerto","destino":"barcelo","rango":{"min":1,"max":4},"precio": 1800},
+{"origen":"aeropuerto","destino":"barcelo","rango":{"min":5,"max":8},"precio": 2700},
+{"origen":"barcelo","destino":"aeropuerto","rango":{"min":1,"max":4},"precio": 1800},
+{"origen":"barcelo","destino":"aeropuerto","rango":{"min":5,"max":8},"precio": 2700},
+
+{"origen":"aeropuerto","destino":"xpu","rango":{"min":1,"max":4},"precio": 1800},
+{"origen":"aeropuerto","destino":"xpu","rango":{"min":5,"max":8},"precio": 2700},
+{"origen":"xpu","destino":"aeropuerto","rango":{"min":1,"max":4},"precio": 1800},
+{"origen":"xpu","destino":"aeropuerto","rango":{"min":5,"max":8},"precio": 2700},
+
+{"origen":"aeropuerto","destino":"catalonia3","rango":{"min":1,"max":4},"precio": 1800},
+{"origen":"aeropuerto","destino":"catalonia3","rango":{"min":5,"max":8},"precio": 2700},
+{"origen":"catalonia3","destino":"aeropuerto","rango":{"min":1,"max":4},"precio": 1800},
+{"origen":"catalonia3","destino":"aeropuerto","rango":{"min":5,"max":8},"precio": 2700},
+
+{"origen":"aeropuerto","destino":"hotel12","rango":{"min":1,"max":4},"precio": 1900},
+{"origen":"aeropuerto","destino":"hotel12","rango":{"min":5,"max":8},"precio": 2850},
+{"origen":"hotel12","destino":"aeropuerto","rango":{"min":1,"max":4},"precio": 1900},
+{"origen":"hotel12","destino":"aeropuerto","rango":{"min":5,"max":8},"precio": 2850},
+
+{"origen":"aeropuerto","destino":"grand7","rango":{"min":1,"max":4},"precio": 1900},
+{"origen":"aeropuerto","destino":"grand7","rango":{"min":5,"max":8},"precio": 2850},
+{"origen":"grand7","destino":"aeropuerto","rango":{"min":1,"max":4},"precio": 1900},
+{"origen":"grand7","destino":"aeropuerto","rango":{"min":5,"max":8},"precio": 2850},
+
+{"origen":"aeropuerto","destino":"hotel13","rango":{"min":1,"max":4},"precio": 1900},
+{"origen":"aeropuerto","destino":"hotel13","rango":{"min":5,"max":8},"precio": 2850},
+{"origen":"hotel13","destino":"aeropuerto","rango":{"min":1,"max":4},"precio": 1900},
+{"origen":"hotel13","destino":"aeropuerto","rango":{"min":5,"max":8},"precio": 2850},
+
+{"origen":"aeropuerto","destino":"secrets4","rango":{"min":1,"max":4},"precio": 1900},
+{"origen":"aeropuerto","destino":"secrets4","rango":{"min":5,"max":8},"precio": 2850},
+{"origen":"secrets4","destino":"aeropuerto","rango":{"min":1,"max":4},"precio": 1900},
+{"origen":"secrets4","destino":"aeropuerto","rango":{"min":5,"max":8},"precio": 2850},
+
+{"origen":"aeropuerto","destino":"grand8","rango":{"min":1,"max":4},"precio": 1900},
+{"origen":"aeropuerto","destino":"grand8","rango":{"min":5,"max":8},"precio": 2850},
+{"origen":"grand8","destino":"aeropuerto","rango":{"min":1,"max":4},"precio": 1900},
+{"origen":"grand8","destino":"aeropuerto","rango":{"min":5,"max":8},"precio": 2850},
+
+{"origen":"aeropuerto","destino":"hotel14","rango":{"min":1,"max":4},"precio": 2000},
+{"origen":"aeropuerto","destino":"hotel14","rango":{"min":5,"max":8},"precio": 2800},
+{"origen":"hotel14","destino":"aeropuerto","rango":{"min":1,"max":4},"precio": 2000},
+{"origen":"hotel14","destino":"aeropuerto","rango":{"min":5,"max":8},"precio": 2800},
+
+{"origen":"aeropuerto","destino":"hotel15","rango":{"min":1,"max":4},"precio": 2000},
+{"origen":"aeropuerto","destino":"hotel15","rango":{"min":5,"max":8},"precio": 2800},
+{"origen":"hotel15","destino":"aeropuerto","rango":{"min":1,"max":4},"precio": 2000},
+{"origen":"hotel15","destino":"aeropuerto","rango":{"min":5,"max":8},"precio": 2800},
+
+{"origen":"aeropuerto","destino":"hotel16","rango":{"min":1,"max":4},"precio": 2000},
+{"origen":"aeropuerto","destino":"hotel16","rango":{"min":5,"max":8},"precio": 2800},
+{"origen":"hotel16","destino":"aeropuerto","rango":{"min":1,"max":4},"precio": 2000},
+{"origen":"hotel16","destino":"aeropuerto","rango":{"min":5,"max":8},"precio": 2800},
+
+{"origen":"aeropuerto","destino":"catalonia4","rango":{"min":1,"max":4},"precio": 2000},
+{"origen":"aeropuerto","destino":"catalonia4","rango":{"min":5,"max":8},"precio": 2800},
+{"origen":"catalonia4","destino":"aeropuerto","rango":{"min":1,"max":4},"precio": 2000},
+{"origen":"catalonia4","destino":"aeropuerto","rango":{"min":5,"max":8},"precio": 2800},
+
+{"origen":"aeropuerto","destino":"mereva","rango":{"min":1,"max":4},"precio": 2100},
+{"origen":"aeropuerto","destino":"mereva","rango":{"min":5,"max":8},"precio": 2940},
+{"origen":"mereva","destino":"aeropuerto","rango":{"min":1,"max":4},"precio": 2100},
+{"origen":"mereva","destino":"aeropuerto","rango":{"min":5,"max":8},"precio": 2940},
+
+{"origen":"aeropuerto","destino":"villa1","rango":{"min":1,"max":4},"precio": 2100},
+{"origen":"aeropuerto","destino":"villa1","rango":{"min":5,"max":8},"precio": 2940},
+{"origen":"villa1","destino":"aeropuerto","rango":{"min":1,"max":4},"precio": 2100},
+{"origen":"villa1","destino":"aeropuerto","rango":{"min":5,"max":8},"precio": 2940},
+
+{"origen":"aeropuerto","destino":"dreams6","rango":{"min":1,"max":4},"precio": 2100},
+{"origen":"aeropuerto","destino":"dreams6","rango":{"min":5,"max":8},"precio": 2940},
+{"origen":"dreams6","destino":"aeropuerto","rango":{"min":1,"max":4},"precio": 2100},
+{"origen":"dreams6","destino":"aeropuerto","rango":{"min":5,"max":8},"precio": 2940},
+
+{"origen":"aeropuerto","destino":"aldea1","rango":{"min":1,"max":4},"precio": 2200},
+{"origen":"aeropuerto","destino":"aldea1","rango":{"min":5,"max":8},"precio": 3080},
+{"origen":"aldea1","destino":"aeropuerto","rango":{"min":1,"max":4},"precio": 2200},
+{"origen":"aldea1","destino":"aeropuerto","rango":{"min":5,"max":8},"precio": 3080},
+
+{"origen":"aeropuerto","destino":"tulum1","rango":{"min":1,"max":4},"precio": 3200},
+{"origen":"aeropuerto","destino":"tulum1","rango":{"min":5,"max":8},"precio": 3200},
+{"origen":"tulum1","destino":"aeropuerto","rango":{"min":1,"max":4},"precio": 3200},
+{"origen":"tulum1","destino":"aeropuerto","rango":{"min":5,"max":8},"precio": 3200},
+
+{"origen":"aeropuerto","tulum":"mereva","rango":{"min":1,"max":4},"precio": 2300},
+{"origen":"aeropuerto","tulum":"mereva","rango":{"min":5,"max":8},"precio": 2800},
+{"origen":"tulum","destino":"aeropuerto","rango":{"min":1,"max":4},"precio": 2300},
+{"origen":"tulum","destino":"aeropuerto","rango":{"min":5,"max":8},"precio": 2800},
+
+{"origen":"aeropuerto","destino":"chiquila","rango":{"min":1,"max":4},"precio": 4200},
+{"origen":"aeropuerto","destino":"chiquila","rango":{"min":5,"max":8},"precio": 6300},
+{"origen":"chiquila","destino":"aeropuerto","rango":{"min":1,"max":4},"precio": 4200},
+{"origen":"chiquila","destino":"aeropuerto","rango":{"min":5,"max":8},"precio": 6300},
+
+{"origen":"aeropuerto","destino":"coba","rango":{"min":1,"max":4},"precio": 5100},
+{"origen":"aeropuerto","destino":"coba","rango":{"min":5,"max":8},"precio": 7650},
+{"origen":"coba","destino":"aeropuerto","rango":{"min":1,"max":4},"precio": 5100},
+{"origen":"coba","destino":"aeropuerto","rango":{"min":5,"max":8},"precio": 7650},
+
+{"origen":"aeropuerto","destino":"valladolid","rango":{"min":1,"max":4},"precio": 5500},
+{"origen":"aeropuerto","destino":"valladolid","rango":{"min":5,"max":8},"precio": 8250},
+{"origen":"valladolid","destino":"aeropuerto","rango":{"min":1,"max":4},"precio": 5500},
+{"origen":"valladolid","destino":"aeropuerto","rango":{"min":5,"max":8},"precio": 8250},
+
+{"origen":"aeropuerto","destino":"chichen","rango":{"min":1,"max":4},"precio": 8900},
+{"origen":"aeropuerto","destino":"chichen","rango":{"min":5,"max":8},"precio": 13350},
+{"origen":"chichen","destino":"aeropuerto","rango":{"min":1,"max":4},"precio": 8900},
+{"origen":"chichen","destino":"aeropuerto","rango":{"min":5,"max":8},"precio": 13350},
+
+{"origen":"aeropuerto","destino":"merida","rango":{"min":1,"max":4},"precio": 9800},
+{"origen":"aeropuerto","destino":"merida","rango":{"min":5,"max":8},"precio": 14700},
+{"origen":"merida","destino":"aeropuerto","rango":{"min":1,"max":4},"precio": 9800},
+{"origen":"merida","destino":"aeropuerto","rango":{"min":5,"max":8},"precio": 14700},
+
+{"origen":"aeropuerto","destino":"bacalar","rango":{"min":1,"max":4},"precio": 9800},
+{"origen":"aeropuerto","destino":"bacalar","rango":{"min":5,"max":8},"precio": 14700},
+{"origen":"bacalar","destino":"aeropuerto","rango":{"min":1,"max":4},"precio": 9800},
+{"origen":"bacalar","destino":"aeropuerto","rango":{"min":5,"max":8},"precio": 14700},
+
+{"origen":"aeropuerto","destino":"mahahual","rango":{"min":1,"max":4},"precio": 9900},
+{"origen":"aeropuerto","destino":"mahahual","rango":{"min":5,"max":8},"precio": 14850},
+{"origen":"mahahual","destino":"aeropuerto","rango":{"min":1,"max":4},"precio": 9900},
+{"origen":"mahahual","destino":"aeropuerto","rango":{"min":5,"max":8},"precio": 14850},
+
+{"origen":"aeropuerto","destino":"ava","rango":{"min":1,"max":4},"precio": 900},
+{"origen":"aeropuerto","destino":"ava","rango":{"min":5,"max":8},"precio": 1440},
+{"origen":"ava","destino":"aeropuerto","rango":{"min":1,"max":4},"precio": 900},
+{"origen":"ava","destino":"aeropuerto","rango":{"min":5,"max":8},"precio": 1440},
+
+{"origen":"aeropuerto","destino":"nizuc","rango":{"min":1,"max":4},"precio": 900},
+{"origen":"aeropuerto","destino":"nizuc","rango":{"min":5,"max":8},"precio": 1440},
+{"origen":"nizuc","destino":"aeropuerto","rango":{"min":1,"max":4},"precio": 900},
+{"origen":"nizuc","destino":"aeropuerto","rango":{"min":5,"max":8},"precio": 1440},
+
+{"origen":"aeropuerto","destino":"westin","rango":{"min":1,"max":4},"precio": 900},
+{"origen":"aeropuerto","destino":"westin","rango":{"min":5,"max":8},"precio": 1440},
+{"origen":"westin","destino":"aeropuerto","rango":{"min":1,"max":4},"precio": 900},
+{"origen":"westin","destino":"aeropuerto","rango":{"min":5,"max":8},"precio": 1440},
+
+{"origen":"aeropuerto","destino":"solaris","rango":{"min":1,"max":4},"precio": 900},
+{"origen":"aeropuerto","destino":"solaris","rango":{"min":5,"max":8},"precio": 1440},
+{"origen":"solaris","destino":"aeropuerto","rango":{"min":1,"max":4},"precio": 900},
+{"origen":"solaris","destino":"aeropuerto","rango":{"min":5,"max":8},"precio": 1440},
+
+{"origen":"aeropuerto","destino":"gr","rango":{"min":1,"max":4},"precio": 900},
+{"origen":"aeropuerto","destino":"gr","rango":{"min":5,"max":8},"precio": 1440},
+{"origen":"gr","destino":"aeropuerto","rango":{"min":1,"max":4},"precio": 900},
+{"origen":"gr","destino":"aeropuerto","rango":{"min":5,"max":8},"precio": 1440},
+
+{"origen":"aeropuerto","destino":"brisas","rango":{"min":1,"max":4},"precio": 900},
+{"origen":"aeropuerto","destino":"brisas","rango":{"min":5,"max":8},"precio": 1440},
+{"origen":"brisas","destino":"aeropuerto","rango":{"min":1,"max":4},"precio": 900},
+{"origen":"brisas","destino":"aeropuerto","rango":{"min":5,"max":8},"precio": 1440},
+
+{"origen":"aeropuerto","destino":"solymar","rango":{"min":1,"max":4},"precio": 900},
+{"origen":"aeropuerto","destino":"solymar","rango":{"min":5,"max":8},"precio": 1440},
+{"origen":"solymar","destino":"aeropuerto","rango":{"min":1,"max":4},"precio": 900},
+{"origen":"solymar","destino":"aeropuerto","rango":{"min":5,"max":8},"precio": 1440},
+
+{"origen":"aeropuerto","destino":"oasis1","rango":{"min":1,"max":4},"precio": 900},
+{"origen":"aeropuerto","destino":"oasis1","rango":{"min":5,"max":8},"precio": 1440},
+{"origen":"oasis1","destino":"aeropuerto","rango":{"min":1,"max":4},"precio": 900},
+{"origen":"oasis1","destino":"aeropuerto","rango":{"min":5,"max":8},"precio": 1440},
+
+{"origen":"aeropuerto","destino":"crown1","rango":{"min":1,"max":4},"precio": 900},
+{"origen":"aeropuerto","destino":"crown1","rango":{"min":5,"max":8},"precio": 1440},
+{"origen":"crown1","destino":"aeropuerto","rango":{"min":1,"max":4},"precio": 900},
+{"origen":"crown1","destino":"aeropuerto","rango":{"min":5,"max":8},"precio": 1440},
+
+{"origen":"aeropuerto","destino":"riu10","rango":{"min":1,"max":4},"precio": 900},
+{"origen":"aeropuerto","destino":"riu10","rango":{"min":5,"max":8},"precio": 1440},
+{"origen":"riu10","destino":"aeropuerto","rango":{"min":1,"max":4},"precio": 900},
+{"origen":"riu10","destino":"aeropuerto","rango":{"min":5,"max":8},"precio": 1440},
+
+{"origen":"aeropuerto","destino":"hyatt4","rango":{"min":1,"max":4},"precio": 900},
+{"origen":"aeropuerto","destino":"hyatt4","rango":{"min":5,"max":8},"precio": 1440},
+{"origen":"hyatt4","destino":"aeropuerto","rango":{"min":1,"max":4},"precio": 900},
+{"origen":"hyatt4","destino":"aeropuerto","rango":{"min":5,"max":8},"precio": 1440},
+
+{"origen":"aeropuerto","destino":"ibero","rango":{"min":1,"max":4},"precio": 900},
+{"origen":"aeropuerto","destino":"ibero","rango":{"min":5,"max":8},"precio": 1440},
+{"origen":"ibero","destino":"aeropuerto","rango":{"min":1,"max":4},"precio": 900},
+{"origen":"ibero","destino":"aeropuerto","rango":{"min":5,"max":8},"precio": 1440},
+
+{"origen":"aeropuerto","destino":"sead","rango":{"min":1,"max":4},"precio": 900},
+{"origen":"aeropuerto","destino":"sead","rango":{"min":5,"max":8},"precio": 1440},
+{"origen":"sead","destino":"aeropuerto","rango":{"min":1,"max":4},"precio": 900},
+{"origen":"sead","destino":"aeropuerto","rango":{"min":5,"max":8},"precio": 1440},
+
+{"origen":"aeropuerto","destino":"hilton1","rango":{"min":1,"max":4},"precio": 900},
+{"origen":"aeropuerto","destino":"hilton1","rango":{"min":5,"max":8},"precio": 1440},
+{"origen":"hilton1","destino":"aeropuerto","rango":{"min":1,"max":4},"precio": 900},
+{"origen":"hilton1","destino":"aeropuerto","rango":{"min":5,"max":8},"precio": 1440},
+
+{"origen":"aeropuerto","destino":"hotel20","rango":{"min":1,"max":4},"precio": 900},
+{"origen":"aeropuerto","destino":"hotel20","rango":{"min":5,"max":8},"precio": 1440},
+{"origen":"hotel20","destino":"aeropuerto","rango":{"min":1,"max":4},"precio": 900},
+{"origen":"hotel20","destino":"aeropuerto","rango":{"min":5,"max":8},"precio": 1440},
+
+{"origen":"aeropuerto","destino":"wy","rango":{"min":1,"max":4},"precio": 900},
+{"origen":"aeropuerto","destino":"wy","rango":{"min":5,"max":8},"precio": 1440},
+{"origen":"wy","destino":"aeropuerto","rango":{"min":1,"max":4},"precio": 900},
+{"origen":"wy","destino":"aeropuerto","rango":{"min":5,"max":8},"precio": 1440},
+
+{"origen":"aeropuerto","destino":"grand5","rango":{"min":1,"max":4},"precio": 900},
+{"origen":"aeropuerto","destino":"grand5","rango":{"min":5,"max":8},"precio": 1440},
+{"origen":"grand5","destino":"aeropuerto","rango":{"min":1,"max":4},"precio": 900},
+{"origen":"grand5","destino":"aeropuerto","rango":{"min":5,"max":8},"precio": 1440},
+
+{"origen":"aeropuerto","destino":"fiesta2","rango":{"min":1,"max":4},"precio": 900},
+{"origen":"aeropuerto","destino":"fiesta2","rango":{"min":5,"max":8},"precio": 1440},
+{"origen":"fiesta2","destino":"aeropuerto","rango":{"min":1,"max":4},"precio": 900},
+{"origen":"fiesta2","destino":"aeropuerto","rango":{"min":5,"max":8},"precio": 1440},
+
+{"origen":"aeropuerto","destino":"the2","rango":{"min":1,"max":4},"precio": 900},
+{"origen":"aeropuerto","destino":"the2","rango":{"min":5,"max":8},"precio": 1440},
+{"origen":"the2","destino":"aeropuerto","rango":{"min":1,"max":4},"precio": 900},
+{"origen":"the2","destino":"aeropuerto","rango":{"min":5,"max":8},"precio": 1440},
+
+{"origen":"aeropuerto","destino":"paradisus","rango":{"min":1,"max":4},"precio": 900},
+{"origen":"aeropuerto","destino":"paradisus","rango":{"min":5,"max":8},"precio": 1440},
+{"origen":"paradisus","destino":"aeropuerto","rango":{"min":1,"max":4},"precio": 900},
+{"origen":"paradisus","destino":"aeropuerto","rango":{"min":5,"max":8},"precio": 1440},
+
+{"origen":"aeropuerto","destino":"marriot","rango":{"min":1,"max":4},"precio": 900},
+{"origen":"aeropuerto","destino":"marriot","rango":{"min":5,"max":8},"precio": 1440},
+{"origen":"marriot","destino":"aeropuerto","rango":{"min":1,"max":4},"precio": 900},
+{"origen":"marriot","destino":"aeropuerto","rango":{"min":5,"max":8},"precio": 1440},
+
+{"origen":"aeropuerto","destino":"jw","rango":{"min":1,"max":4},"precio": 900},
+{"origen":"aeropuerto","destino":"jw","rango":{"min":5,"max":8},"precio": 1440},
+{"origen":"jw","destino":"aeropuerto","rango":{"min":1,"max":4},"precio": 900},
+{"origen":"jw","destino":"aeropuerto","rango":{"min":5,"max":8},"precio": 1440},
+
+{"origen":"aeropuerto","destino":"hard","rango":{"min":1,"max":4},"precio": 900},
+{"origen":"aeropuerto","destino":"hard","rango":{"min":5,"max":8},"precio": 1440},
+{"origen":"hard","destino":"aeropuerto","rango":{"min":1,"max":4},"precio": 900},
+{"origen":"hard","destino":"aeropuerto","rango":{"min":5,"max":8},"precio": 1440},
+
+{"origen":"aeropuerto","destino":"sandos","rango":{"min":1,"max":4},"precio": 900},
+{"origen":"aeropuerto","destino":"sandos","rango":{"min":5,"max":8},"precio": 1440},
+{"origen":"sandos","destino":"aeropuerto","rango":{"min":1,"max":4},"precio": 900},
+{"origen":"sandos","destino":"aeropuerto","rango":{"min":5,"max":8},"precio": 1440},
+
+{"origen":"aeropuerto","destino":"kempinski","rango":{"min":1,"max":4},"precio": 900},
+{"origen":"aeropuerto","destino":"kempinski","rango":{"min":5,"max":8},"precio": 1440},
+{"origen":"kempinski","destino":"aeropuerto","rango":{"min":1,"max":4},"precio": 900},
+{"origen":"kempinski","destino":"aeropuerto","rango":{"min":5,"max":8},"precio": 1440},
+
+{"origen":"aeropuerto","destino":"the1","rango":{"min":1,"max":4},"precio": 900},
+{"origen":"aeropuerto","destino":"the1","rango":{"min":5,"max":8},"precio": 1440},
+{"origen":"the1","destino":"aeropuerto","rango":{"min":1,"max":4},"precio": 900},
+{"origen":"the1","destino":"aeropuerto","rango":{"min":5,"max":8},"precio": 1440},
+
+{"origen":"aeropuerto","destino":"kuku","rango":{"min":1,"max":4},"precio": 900},
+{"origen":"aeropuerto","destino":"kuku","rango":{"min":5,"max":8},"precio": 1440},
+{"origen":"kuku","destino":"aeropuerto","rango":{"min":1,"max":4},"precio": 900},
+{"origen":"kuku","destino":"aeropuerto","rango":{"min":5,"max":8},"precio": 1440},
+
+{"origen":"aeropuerto","destino":"casa1","rango":{"min":1,"max":4},"precio": 900},
+{"origen":"aeropuerto","destino":"casa1","rango":{"min":5,"max":8},"precio": 1440},
+{"origen":"casa1","destino":"aeropuerto","rango":{"min":1,"max":4},"precio": 900},
+{"origen":"casa1","destino":"aeropuerto","rango":{"min":5,"max":8},"precio": 1440},
+
+{"origen":"aeropuerto","destino":"occidental1","rango":{"min":1,"max":4},"precio": 900},
+{"origen":"aeropuerto","destino":"occidental1","rango":{"min":5,"max":8},"precio": 1440},
+{"origen":"occidental1","destino":"aeropuerto","rango":{"min":1,"max":4},"precio": 900},
+{"origen":"occidental1","destino":"aeropuerto","rango":{"min":5,"max":8},"precio": 1440},
+
+{"origen":"aeropuerto","destino":"paraiso1","rango":{"min":1,"max":4},"precio": 900},
+{"origen":"aeropuerto","destino":"paraiso1","rango":{"min":5,"max":8},"precio": 1440},
+{"origen":"paraiso1","destino":"aeropuerto","rango":{"min":1,"max":4},"precio": 900},
+{"origen":"paraiso1","destino":"aeropuerto","rango":{"min":5,"max":8},"precio": 1440},
+
+{"origen":"aeropuerto","destino":"riu9","rango":{"min":1,"max":4},"precio": 900},
+{"origen":"aeropuerto","destino":"riu9","rango":{"min":5,"max":8},"precio": 1440},
+{"origen":"riu9","destino":"aeropuerto","rango":{"min":1,"max":4},"precio": 900},
+{"origen":"riu9","destino":"aeropuerto","rango":{"min":5,"max":8},"precio": 1440},
+
+{"origen":"aeropuerto","destino":"live","rango":{"min":1,"max":4},"precio": 900},
+{"origen":"aeropuerto","destino":"live","rango":{"min":5,"max":8},"precio": 1440},
+{"origen":"live","destino":"aeropuerto","rango":{"min":1,"max":4},"precio": 900},
+{"origen":"live","destino":"aeropuerto","rango":{"min":5,"max":8},"precio": 1440},
+
+{"origen":"aeropuerto","destino":"wes","rango":{"min":1,"max":4},"precio": 900},
+{"origen":"aeropuerto","destino":"wes","rango":{"min":5,"max":8},"precio": 1440},
+{"origen":"wes","destino":"aeropuerto","rango":{"min":1,"max":4},"precio": 900},
+{"origen":"wes","destino":"aeropuerto","rango":{"min":5,"max":8},"precio": 1440},
+
+{"origen":"aeropuerto","destino":"royal","rango":{"min":1,"max":4},"precio": 900},
+{"origen":"aeropuerto","destino":"royal","rango":{"min":5,"max":8},"precio": 1440},
+{"origen":"royal","destino":"aeropuerto","rango":{"min":1,"max":4},"precio": 900},
+{"origen":"royal","destino":"aeropuerto","rango":{"min":5,"max":8},"precio": 1440},
+
+{"origen":"aeropuerto","destino":"beach1","rango":{"min":1,"max":4},"precio": 900},
+{"origen":"aeropuerto","destino":"beach1","rango":{"min":5,"max":8},"precio": 1440},
+{"origen":"beach1","destino":"aeropuerto","rango":{"min":1,"max":4},"precio": 900},
+{"origen":"beach1","destino":"aeropuerto","rango":{"min":5,"max":8},"precio": 1440},
+
+{"origen":"aeropuerto","destino":"hotel22","rango":{"min":1,"max":4},"precio": 900},
+{"origen":"aeropuerto","destino":"hotel22","rango":{"min":5,"max":8},"precio": 1440},
+{"origen":"hotel22","destino":"aeropuerto","rango":{"min":1,"max":4},"precio": 900},
+{"origen":"hotel22","destino":"aeropuerto","rango":{"min":5,"max":8},"precio": 1440},
+
+{"origen":"aeropuerto","destino":"hotel50","rango":{"min":1,"max":4},"precio": 900},
+{"origen":"aeropuerto","destino":"hotel50","rango":{"min":5,"max":8},"precio": 1440},
+{"origen":"hotel50","destino":"aeropuerto","rango":{"min":1,"max":4},"precio": 900},
+{"origen":"hotel50","destino":"aeropuerto","rango":{"min":5,"max":8},"precio": 1440},
+
+{"origen":"aeropuerto","destino":"hyatt3","rango":{"min":1,"max":4},"precio": 900},
+{"origen":"aeropuerto","destino":"hyatt3","rango":{"min":5,"max":8},"precio": 1440},
+{"origen":"hyatt3","destino":"aeropuerto","rango":{"min":1,"max":4},"precio": 900},
+{"origen":"hyatt3","destino":"aeropuerto","rango":{"min":5,"max":8},"precio": 1440},
+
+{"origen":"aeropuerto","destino":"sun","rango":{"min":1,"max":4},"precio": 900},
+{"origen":"aeropuerto","destino":"sun","rango":{"min":5,"max":8},"precio": 1440},
+{"origen":"sun","destino":"aeropuerto","rango":{"min":1,"max":4},"precio": 900},
+{"origen":"sun","destino":"aeropuerto","rango":{"min":5,"max":8},"precio": 1440},
+
+{"origen":"aeropuerto","destino":"parkr","rango":{"min":1,"max":4},"precio": 900},
+{"origen":"aeropuerto","destino":"parkr","rango":{"min":5,"max":8},"precio": 1440},
+{"origen":"parkr","destino":"aeropuerto","rango":{"min":1,"max":4},"precio": 900},
+{"origen":"parkr","destino":"aeropuerto","rango":{"min":5,"max":8},"precio": 1440},
+
+{"origen":"aeropuerto","destino":"grandp","rango":{"min":1,"max":4},"precio": 900},
+{"origen":"aeropuerto","destino":"grandp","rango":{"min":5,"max":8},"precio": 1440},
+{"origen":"grandp","destino":"aeropuerto","rango":{"min":1,"max":4},"precio": 900},
+{"origen":"grandp","destino":"aeropuerto","rango":{"min":5,"max":8},"precio": 1440},
+
+{"origen":"aeropuerto","destino":"sunset","rango":{"min":1,"max":4},"precio": 900},
+{"origen":"aeropuerto","destino":"sunset","rango":{"min":5,"max":8},"precio": 1440},
+{"origen":"sunset","destino":"aeropuerto","rango":{"min":1,"max":4},"precio": 900},
+{"origen":"sunset","destino":"aeropuerto","rango":{"min":5,"max":8},"precio": 1440},
+
+{"origen":"aeropuerto","destino":"leb","rango":{"min":1,"max":4},"precio": 900},
+{"origen":"aeropuerto","destino":"leb","rango":{"min":5,"max":8},"precio": 1440},
+{"origen":"leb","destino":"aeropuerto","rango":{"min":1,"max":4},"precio": 900},
+{"origen":"leb","destino":"aeropuerto","rango":{"min":5,"max":8},"precio": 1440},
+
+{"origen":"aeropuerto","destino":"royalton2","rango":{"min":1,"max":4},"precio": 900},
+{"origen":"aeropuerto","destino":"royalton2","rango":{"min":5,"max":8},"precio": 1440},
+{"origen":"royalton2","destino":"aeropuerto","rango":{"min":1,"max":4},"precio": 900},
+{"origen":"royalton2","destino":"aeropuerto","rango":{"min":5,"max":8},"precio": 1440},
+
+{"origen":"aeropuerto","destino":"porto","rango":{"min":1,"max":4},"precio": 900},
+{"origen":"aeropuerto","destino":"porto","rango":{"min":5,"max":8},"precio": 1440},
+{"origen":"porto","destino":"aeropuerto","rango":{"min":1,"max":4},"precio": 900},
+{"origen":"porto","destino":"aeropuerto","rango":{"min":5,"max":8},"precio": 1440},
+
+{"origen":"aeropuerto","destino":"ocean5","rango":{"min":1,"max":4},"precio": 900},
+{"origen":"aeropuerto","destino":"ocean5","rango":{"min":5,"max":8},"precio": 1440},
+{"origen":"ocean5","destino":"aeropuerto","rango":{"min":1,"max":4},"precio": 900},
+{"origen":"ocean5","destino":"aeropuerto","rango":{"min":5,"max":8},"precio": 1440},
+
+{"origen":"aeropuerto","destino":"krystal1","rango":{"min":1,"max":4},"precio": 900},
+{"origen":"aeropuerto","destino":"krystal1","rango":{"min":5,"max":8},"precio": 1440},
+{"origen":"krystal1","destino":"aeropuerto","rango":{"min":1,"max":4},"precio": 900},
+{"origen":"krystal1","destino":"aeropuerto","rango":{"min":5,"max":8},"precio": 1440},
+
+{"origen":"aeropuerto","destino":"alof","rango":{"min":1,"max":4},"precio": 900},
+{"origen":"aeropuerto","destino":"alof","rango":{"min":5,"max":8},"precio": 1440},
+{"origen":"alof","destino":"aeropuerto","rango":{"min":1,"max":4},"precio": 900},
+{"origen":"alof","destino":"aeropuerto","rango":{"min":5,"max":8},"precio": 1440},
+
+{"origen":"aeropuerto","destino":"fiesta11","rango":{"min":1,"max":4},"precio": 900},
+{"origen":"aeropuerto","destino":"fiesta11","rango":{"min":5,"max":8},"precio": 1440},
+{"origen":"fiesta11","destino":"aeropuerto","rango":{"min":1,"max":4},"precio": 900},
+{"origen":"fiesta11","destino":"aeropuerto","rango":{"min":5,"max":8},"precio": 1440},
+
+{"origen":"aeropuerto","destino":"hyatt2","rango":{"min":1,"max":4},"precio": 900},
+{"origen":"aeropuerto","destino":"hyatt2","rango":{"min":5,"max":8},"precio": 1440},
+{"origen":"hyatt2","destino":"aeropuerto","rango":{"min":1,"max":4},"precio": 900},
+{"origen":"hyatt2","destino":"aeropuerto","rango":{"min":5,"max":8},"precio": 1440},
+
+{"origen":"aeropuerto","destino":"krystal","rango":{"min":1,"max":4},"precio": 900},
+{"origen":"aeropuerto","destino":"krystal","rango":{"min":5,"max":8},"precio": 1440},
+{"origen":"krystal","destino":"aeropuerto","rango":{"min":1,"max":4},"precio": 900},
+{"origen":"krystal","destino":"aeropuerto","rango":{"min":5,"max":8},"precio": 1440},
+
+{"origen":"aeropuerto","destino":"riu8","rango":{"min":1,"max":4},"precio": 900},
+{"origen":"aeropuerto","destino":"riu8","rango":{"min":5,"max":8},"precio": 1440},
+{"origen":"riu8","destino":"aeropuerto","rango":{"min":1,"max":4},"precio": 900},
+{"origen":"riu8","destino":"aeropuerto","rango":{"min":5,"max":8},"precio": 1440},
+
+{"origen":"aeropuerto","destino":"riu7","rango":{"min":1,"max":4},"precio": 900},
+{"origen":"aeropuerto","destino":"riu7","rango":{"min":5,"max":8},"precio": 1440},
+{"origen":"riu7","destino":"aeropuerto","rango":{"min":1,"max":4},"precio": 900},
+{"origen":"riu7","destino":"aeropuerto","rango":{"min":5,"max":8},"precio": 1440},
+
+{"origen":"aeropuerto","destino":"fiesta","rango":{"min":1,"max":4},"precio": 900},
+{"origen":"aeropuerto","destino":"fiesta","rango":{"min":5,"max":8},"precio": 1440},
+{"origen":"fiesta","destino":"aeropuerto","rango":{"min":1,"max":4},"precio": 900},
+{"origen":"fiesta","destino":"aeropuerto","rango":{"min":5,"max":8},"precio": 1440},
+
+{"origen":"aeropuerto","destino":"dreams4","rango":{"min":1,"max":4},"precio": 900},
+{"origen":"aeropuerto","destino":"dreams4","rango":{"min":5,"max":8},"precio": 1440},
+{"origen":"dreams4","destino":"aeropuerto","rango":{"min":1,"max":4},"precio": 900},
+{"origen":"dreams4","destino":"aeropuerto","rango":{"min":5,"max":8},"precio": 1440},
+
+{"origen":"aeropuerto","destino":"presidente","rango":{"min":1,"max":4},"precio": 900},
+{"origen":"aeropuerto","destino":"presidente","rango":{"min":5,"max":8},"precio": 1440},
+{"origen":"presidente","destino":"aeropuerto","rango":{"min":1,"max":4},"precio": 900},
+{"origen":"presidente","destino":"aeropuerto","rango":{"min":5,"max":8},"precio": 1440},
+
+{"origen":"aeropuerto","destino":"dos","rango":{"min":1,"max":4},"precio": 900},
+{"origen":"aeropuerto","destino":"dos","rango":{"min":5,"max":8},"precio": 1440},
+{"origen":"dos","destino":"aeropuerto","rango":{"min":1,"max":4},"precio": 900},
+{"origen":"dos","destino":"aeropuerto","rango":{"min":5,"max":8},"precio": 1440},
+
+{"origen":"aeropuerto","destino":"casa","rango":{"min":1,"max":4},"precio": 900},
+{"origen":"aeropuerto","destino":"casa","rango":{"min":5,"max":8},"precio": 1440},
+{"origen":"casa","destino":"aeropuerto","rango":{"min":1,"max":4},"precio": 900},
+{"origen":"casa","destino":"aeropuerto","rango":{"min":5,"max":8},"precio": 1440},
+
+{"origen":"aeropuerto","destino":"riu6","rango":{"min":1,"max":4},"precio": 900},
+{"origen":"aeropuerto","destino":"riu6","rango":{"min":5,"max":8},"precio": 1440},
+{"origen":"riu6","destino":"aeropuerto","rango":{"min":1,"max":4},"precio": 900},
+{"origen":"riu6","destino":"aeropuerto","rango":{"min":5,"max":8},"precio": 1440},
+
+{"origen":"aeropuerto","destino":"maya1","rango":{"min":1,"max":4},"precio": 900},
+{"origen":"aeropuerto","destino":"maya1","rango":{"min":5,"max":8},"precio": 1440},
+{"origen":"maya1","destino":"aeropuerto","rango":{"min":1,"max":4},"precio": 900},
+{"origen":"maya1","destino":"aeropuerto","rango":{"min":5,"max":8},"precio": 1440},
+
+{"origen":"aeropuerto","destino":"riu5","rango":{"min":1,"max":4},"precio": 900},
+{"origen":"aeropuerto","destino":"riu5","rango":{"min":5,"max":8},"precio": 1440},
+{"origen":"riu5","destino":"aeropuerto","rango":{"min":1,"max":4},"precio": 900},
+{"origen":"riu5","destino":"aeropuerto","rango":{"min":5,"max":8},"precio": 1440},
+
+{"origen":"aeropuerto","destino":"bre","rango":{"min":1,"max":4},"precio": 900},
+{"origen":"aeropuerto","destino":"bre","rango":{"min":5,"max":8},"precio": 1440},
+{"origen":"bre","destino":"aeropuerto","rango":{"min":1,"max":4},"precio": 900},
+{"origen":"bre","destino":"aeropuerto","rango":{"min":5,"max":8},"precio": 1440},
+
+{"origen":"aeropuerto","destino":"sens1","rango":{"min":1,"max":4},"precio": 900},
+{"origen":"aeropuerto","destino":"sens1","rango":{"min":5,"max":8},"precio": 1440},
+{"origen":"sens1","destino":"aeropuerto","rango":{"min":1,"max":4},"precio": 900},
+{"origen":"sens1","destino":"aeropuerto","rango":{"min":5,"max":8},"precio": 1440},
+
+{"origen":"aeropuerto","destino":"grand3","rango":{"min":1,"max":4},"precio": 900},
+{"origen":"aeropuerto","destino":"grand3","rango":{"min":5,"max":8},"precio": 1440},
+{"origen":"grand3","destino":"aeropuerto","rango":{"min":1,"max":4},"precio": 900},
+{"origen":"grand3","destino":"aeropuerto","rango":{"min":5,"max":8},"precio": 1440},
+
+{"origen":"aeropuerto","destino":"occidental","rango":{"min":1,"max":4},"precio": 900},
+{"origen":"aeropuerto","destino":"occidental","rango":{"min":5,"max":8},"precio": 1440},
+{"origen":"occidental","destino":"aeropuerto","rango":{"min":1,"max":4},"precio": 900},
+{"origen":"occidental","destino":"aeropuerto","rango":{"min":5,"max":8},"precio": 1440},
+
+{"origen":"aeropuerto","destino":"aquamarina1","rango":{"min":1,"max":4},"precio": 900},
+{"origen":"aeropuerto","destino":"aquamarina1","rango":{"min":5,"max":8},"precio": 1440},
+{"origen":"aquamarina1","destino":"aeropuerto","rango":{"min":1,"max":4},"precio": 900},
+{"origen":"aquamarina1","destino":"aeropuerto","rango":{"min":5,"max":8},"precio": 1440},
+
+{"origen":"aeropuerto","destino":"ocean4","rango":{"min":1,"max":4},"precio": 900},
+{"origen":"aeropuerto","destino":"ocean4","rango":{"min":5,"max":8},"precio": 1440},
+{"origen":"ocean4","destino":"aeropuerto","rango":{"min":1,"max":4},"precio": 900},
+{"origen":"ocean4","destino":"aeropuerto","rango":{"min":5,"max":8},"precio": 1440},
+
+{"origen":"aeropuerto","destino":"temp1","rango":{"min":1,"max":4},"precio": 900},
+{"origen":"aeropuerto","destino":"temp1","rango":{"min":5,"max":8},"precio": 1440},
+{"origen":"temp1","destino":"aeropuerto","rango":{"min":1,"max":4},"precio": 900},
+{"origen":"temp1","destino":"aeropuerto","rango":{"min":5,"max":8},"precio": 1440}
+]

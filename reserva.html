@@ -1,0 +1,587 @@
+<!doctype html>
+<html lang="es"> 
+    <head>
+      <meta  charset="UTF-8">
+      <meta name="viewport"
+      content="width=device-width,initial-scale=1.0">
+      <link rel="stylesheet" href="style.css">
+      <link rel="stylesheet" href="fab.css">
+        <link rel="stylesheet" href="http://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"><!--link para que te agregué los iconos de las redes-->
+      <title>Servicios|TT Soregey SA de CV</title>
+      </head>
+      <body>
+    <!--ENCABEZADO-->
+    <header class="encabezado">
+      <div class="logo-texto">
+        <img src="logoSoregey.png" alt="logoSoregey">
+        <span class="slogan">Tu mejor transporte confiable y <br>seguro en el Caribe Mexicano</span>
+         <!-- Botón hamburguesa SOLO para móvil -->
+  <button class="menu-toggle" aria-controls="nav" aria-expanded="false" aria-label="Abrir menú">☰</button>
+      </div>
+      <nav class="nav-menu">
+        <a href="index.html">INICIO</a>
+      <div class="dropdown">
+        <a href="#">SERVICIOS</a>
+        <div class="dropdown-content">
+          <a href="unidades.html">UNIDADES</a>
+          <a href="servicios.html">SERVICIOS</a>
+        </div>
+      </div>
+        <a href="contacto.html">CONTACTO</a>
+      </nav>
+    </header><!--hasta aca se acaba el menu de navegacion-->
+
+       <!--IMAGEN DE PORTADA-->
+          <section class="portadatt">
+          <img src="PORTADATTRESERVA.png" alt="Portadatt"></section>
+
+      <!--cuerpo de la página-->
+      <div class="reserva-container">
+      <h2 class="reserva-header"><br><center>RESERVA AHORA</center></h2>
+
+
+    <!--FORMULARIO-->
+    <div class="formulario-caja">
+    <form class="formulario-reserva" id="form-reserva"> 
+            <!--en vez de mi correo va a ir el correo de la empresa oficial, solo puse el mio para probar que lleguen sus mensajes-->
+            <div class="fila"><div class="campo"><label for="nombre">NOMBRE:</label><input type="text" id="nombre" name="nombre" placeholder="NOMBRE" required>
+              </div></div> 
+
+                <div class="fila"><div class="campo"><label for="TEL">TELÉFONO:</label><input type="tel" id="numtel" name="numtel" placeholder="NÚMERO DE TELÉFONO" required>
+                </div></div>
+
+                <div class="fila"><div class="campo"><label for="CORREO">CORREO:</label><input type="email" id="correo" name="correo" placeholder="CORREO ELECTRÓNICO" required>
+                  </div></div>
+       <div class="fila"><div class="campo">
+<label for="origen">ORIGEN:</label>
+<select id="origen" name="origen" required>
+  <option value="">SELECCIONA EL ORIGEN</option> 
+                  <option value="aeropuerto" data-tipo="aeropuerto">AEROPUERTO CANCÚN </option>
+                  <option value="zona" data-tipo="hotel">ZONA HOTELERA CANCÚN</option>
+                  <option value="moon" data-tipo="hotel">MOON PALACE</option>
+                  <option value="haven" data-tipo="hotel">HAVEN</option>
+                  <option value="hilton" data-tipo="hotel">HILTON CANCÚN</option>
+                  <option value="dreams" data-tipo="hotel">DREAMS NATURA</option>
+                  <option value="royalton" data-tipo="hotel">ROYALTON RIVIERA</option>
+                  <option value="royalton1" data-tipo="hotel">ROYALTON SPLASH</option>
+                  <option value="paraiso" data-tipo="hotel">PARAÍSO LA  BONITA</option>
+                  <option value="sensira" data-tipo="hotel">SENSIRA RESORT RIVIERA MAYA</option>
+                  <option value="crown" data-tipo="hotel">CROWN PARADISE RIVIERA MAYA</option>
+                  <option value="margaritaville" data-tipo="hotel">MARGARITAVILLE ISLAND RIVIERA MAYA</option>
+                  <option value="desire1" data-tipo="hotel">DESIRE RIVIERA MAYA</option>
+                  <option value="secret" data-tipo="hotel">SECRETS RIVIERA  MAYA</option>
+                  <option value="palmar" data-tipo="hotel">PALMAR BEACH SPA RIVIERA MAYA</option>
+                  <option value="hyatt" data-tipo="hotel">HYATT ZIVA RIVIERA MAYA</option>
+                  <option value="ocean" data-tipo="hotel">OCEAN CORAL AND TURQUESA</option>
+                  <option value="dreams2"data-tipo="hotel">DREAMS SAPHIRE AND SPA</option>
+                  <option value="excellent"data-tipo="hotel">EXCELLENCE RIVIERA MAYA</option>
+                  <option value="dreams1" data-tipo="hotel">DREAMS RIVIERA CANCÚN</option>
+                  <option value="the" data-tipo="hotel">THE FIVES RIVIERA MAYA</option>
+                  <option value="dreams3" data-tipo="hotel">DREAMS JADE PUERTO MORELOS</option>
+                  <option value="el" data-tipo="hotel">EL CID SPA RESORT</option> 
+                  <option value="ventus" data-tipo="hotel">VENTUS MARINA CID</option>
+                  <option value="nic" data-tipo="hotel">NICKELODEON RIVIERA MAYA</option>
+                  <option value="gen" data-tipo="hotel">GENERATIONS RIVIERA MAYA</option>
+                  <option value="eld" data-tipo="hotel">EL DORADO ROYAL</option> 
+                  <option value="garza" data-tipo="hotel">GARZA BLANCA</option> 
+                  <option value="villa" data-tipo="hotel">VILLA DEL PALMAR</option>
+                  <option value="atelier" data-tipo="hotel">ATELIER PLAYA MUJERES </option>
+                  <option value="sls" data-tipo="hotel">SLS PLAYA MUJERES</option>
+                  <option value="laamada" data-tipo="hotel">LA AMADA PLAYA MUJERES </option>
+                  <option value="exc" data-tipo="hotel">EXCELLENCE PLAYA MUJERES</option>
+                  <option value="secrets2" data-tipo="hotel">SECRETS PLAYA MUJERES</option>
+                  <option value="dreas4" data-tipo="hotel">DREAMS PLAYA MUJERES</option>
+                  <option value="val" data-tipo="hotel">VALENTIN IMPERIAL</option> 
+                  <option value="vid" data-tipo="hotel">VIDANTA</option> 
+                  <option value="iber" data-tipo="hotel">IBEROSTAR PARAISO</option>
+                  <option value="secrets3" data-tipo="hotel">SECRETS MAROMA</option>
+                  <option value="chable" data-tipo="hotel">CHABLE MAROMA</option>
+                  <option value="maroma" data-tipo="hotel">MAROMA BELMOND RIVIERA MAYA</option>
+                  <option value="catalonia" data-tipo="hotel">CATALONIA PLAYA MAROMA</option>
+                  <option value="dorado" data-tipo="hotel">DORADO MAROMA</option>
+                  <option value="st" data-tipo="hotel">ST. REGIS KANAI</option>
+                  <option value="edition" data-tipo="hotel">EDITION KANAI</option>
+                  <option value="etereo" data-tipo="hotel">ETEREO KANAI</option >
+                  <option value="hacienda" data-tipo="hotel">HACIENDA TRES RÍOS</option>
+                  <option value="blue1" data-tipo="hotel">BLUE BAY GRAND ESMERALDA</option>
+                  <option value="trs1"data-tipo="hotel">TRS COSTA MUJERES</option>
+                  <option value="grand1"data-tipo="hotel">GRAND PALLADIUM COSTA MUJERES</option>
+                  <option value="riu1"data-tipo="hotel">RIU LATINO COSTA MUJERES</option>
+                  <option value="majestic"data-tipo="hotel">MAJESTIC COSTA MUJERES</option>
+                  <option value="catalonia1"data-tipo="hotel">CATALONIA GRAND COSTA  MUJERES</option>
+                  <option value="ocean1"data-tipo="hotel">OCEAN AZURE COSTA MUJERES</option>
+                  <option value="planet1"data-tipo="hotel">PLANET HOLLYWOOD</option> 
+                  <option value="secret4"data-tipo="hotel">SECRETS PLAYA BLANCA</option>
+                  <option value="riu3"data-tipo="hotel">RIU PALACE COSTA MUJERES</option>
+                  <option value="riu4"data-tipo="hotel">RIU DUNAMAR</option>
+                  <option value="ocean3"data-tipo="hotel">OCEAN MAYAN ROYALE</option> 
+                  <option value="hyatt1"data-tipo="hotel">HYATT ZILARA RIVIERA MAYA</option>
+                  <option value="blue3"data-tipo="hotel">BLUE DIAMOND</option> 
+                  <option value="fairmont1"data-tipo="hotel">FAIRMONT MAYAKOBA</option>
+                  <option value="banyan2"data-tipo="hotel">BANYAN TREE MAYAKOBA</option>
+                  <option value="rose"data-tipo="hotel">ROSE WOOD MAYAKOBA</option>
+                  <option value="andaz"data-tipo="hotel">ANDAZ MAYAKOBA</option> 
+                  <option value="grand4"data-tipo="hotel">GRAND VELAS</option> 
+                  <option value="grand2"data-tipo="hotel">GRAND PRINCESS RIVIERA</option>
+                  <option value="platinum"data-tipo="hotel">PLATINUM YUCATAN PRINCESS</option>
+                  <option value="ocean2"data-tipo="hotel">OCEAN RIVIERA PARADISE</option>
+                  <option value="viceroy"data-tipo="hotel">VICEROY RIVIERA MAYA</option>
+                  <option value="sandos1"data-tipo="hotel">SANDOS CARACOL</option> 
+                  <option value="secret1"data-tipo="hotel">SECRETS MOXCHE</option> 
+                  <option value="mareazul1"data-tipo="hotel">MAREAZUL BEACH RIVIERA MAYA</option>
+                  <option value="paradisus1"data-tipo="hotel">PARADISUS PLAYA DEL CARMEN</option>
+                  <option value="riviera"data-tipo="hotel">RIVIERA DEL SOL</option> 
+                  <option value="posada"data-tipo="hotel">POSADA MARIPOSA</option> 
+                  <option value="aldea"data-tipo="hotel">ALDEA THAI PLAYA DEL CARMEN</option>
+                  <option value="fiesta3"data-tipo="hotel">FIESTA INN PLAYA DEL CARMEN</option>
+                  <option value="kavia"data-tipo="hotel">KAVIA 5A AVENIDA</option> 
+                  <option value="cruz"data-tipo="hotel">CRUZ CON MAR</option> 
+                  <option value="oceana"data-tipo="hotel">OCEANA</option>
+                  <option value="the3"data-tipo="hotel">THE REEF 28</option> 
+                  <option value="grand6"data-tipo="hotel">GRAND HYATT PLAYA DEL CARMEN</option>
+                  <option value="serenuty"data-tipo="hotel">SERENUTY PLAYA DEL CARMEN</option>
+                  <option value="wyndham"data-tipo="hotel">WYNDHAM ALLTRA PLAYA DEL CARMEN</option>
+                  <option value="hyatt5"data-tipo="hotel">HYATT VIVID PLAYA DEL CARMEN</option>
+                  <option value="plaza1"data-tipo="hotel">PLAZA PLAYA DEL CARMEN</option>
+                  <option value="holidY"data-tipo="hotel">HOLIDAY INN EXPRESS PLAYA DEL CARMEN</option>
+                  <option value="CARIBEAN1"data-tipo="hotel">CARIBEAN PARADISE AND SPA</option>
+                  <option value="the4"data-tipo="hotel">THE GREEN VILLAS BOUTIQUE</option>
+                  <option value="hacienda33"data-tipo="hotel">HACIENDA REAL DEL CARIBE</option>
+                  <option value="nautilus"data-tipo="hotel">NAUTILUS RESORT</option> 
+                  <option value="mahekal"data-tipo="hotel">MAHEKAL RESORT</option> 
+                  <option value="paradisus2"data-tipo="hotel">PARADISUS-GRAND HYATT-MAHEKAL</option>
+                  <option value="ferry"data-tipo="hotel">FERRY PLAYA DEL CARMEN</option>
+                  <option value="hotel4"data-tipo="hotel">HOTEL RIU LUPITA</option>
+                  <option value="hotel5"data-tipo="hotel">HOTEL RIU TEQUILA</option> 
+                  <option value="hotel6"data-tipo="hotel">HOTEL RIU PALACE</option> 
+                  <option value="hotel7"data-tipo="hotel">HOTEL RIU YUCATAN</option> 
+                  <option value="hotel8"data-tipo="hotel">HOTEL IBEROSTAR QUETZAL</option>
+                  <option value="hotel9"data-tipo="hotel">HOTEL IBEROSTAR TUCAN</option>
+                  <option value="hotel10"data-tipo="hotel">HOTEL IBEROSTAR</option> 
+                  <option value="xcaret"data-tipo="hotel">XCARET MÉXICO</option> 
+                  <option value="xcaret1"data-tipo="hotel">XCARET ARTE</option> 
+                  <option value="xcaret2"data-tipo="hotel">XCARET OCCIDENTAL</option> 
+                  <option value="dreams5"data-tipo="hotel">DREAMS PTO AVENTURAS</option>
+                  <option value="catalonia2"data-tipo="hotel">CATALONIA RIVIERA MAYA</option>
+                  <option value="esencia"data-tipo="hotel">ESENCIA RESORT</option> 
+                  <option value="puerto"data-tipo="hotel">PUERTO AVENTURAS BEACH</option>
+                  <option value="hard1"data-tipo="hotel">HARD ROCK</option>
+                  <option value="barcelo"data-tipo="hotel">BARCELO</option> 
+                  <option value="xpu"data-tipo="hotel">XPU-HA</option> 
+                  <option value="catalonia3"data-tipo="hotel">CATALONIA ROYAL</option>
+                  <option value="hotel12"data-tipo="hotel">HOTEL ÚNICO</option>
+                  <option value="grand7"data-tipo="hotel">GRAND PALLADIUM</option>
+                  <option value="hotel13"data-tipo="hotel">HOTEL SIRENIS</option>
+                  <option value="secrets4"data-tipo="hotel">SECRETS AKUMAL</option>
+                  <option value="grand8"data-tipo="hotel">GRAN OASIS TULUM</option>
+                  <option value="hotel14"data-tipo="hotel">HOTEL BAHÍA PRINCIPE GRAND</option>
+                  <option value="hotel15"data-tipo="hotel">HOTEL HILTON TULUM</option>
+                  <option value="hotel16"data-tipo="hotel">HOTEL CONRAD TULUM</option>
+                  <option value="catalonia4"data-tipo="hotel">CATALONIA ROYAL TULUM</option>
+                  <option value="mereva"data-tipo="hotel">MEREVA TULUM</option> 
+                  <option value="villa1"data-tipo="hotel">VILLA CIELO TULUM</option>
+                  <option value="dreams6"data-tipo="hotel">DREAMS TULUM</option> 
+                  <option value="aldea1"data-tipo="hotel">ALDEA ZAMA</option> 
+                  <option value="tulum"data-tipo="hotel">TULUM CENTRO</option> 
+                  <option value="tulum1"data-tipo="hotel">TULUM-BOCAPAILA</option>
+                  <option value="chiquila"data-tipo="hotel">CHIQUILA</option>
+                  <option value="coba"data-tipo="hotel">COBA</option> 
+                  <option value="valladolid"data-tipo="hotel">VALLADOLID</option>
+                  <option value="chichen"data-tipo="hotel">CHICHEN-ITZA </option>
+                  <option value="merida"data-tipo="hotel">MÉRIDA</option>
+                  <option value="bacalar"data-tipo="hotel">BACALAR</option>
+                  <option value="mahahual"data-tipo="hotel">MAHAHUAL</option>
+                  <option value="ava"data-tipo="hotel">AVA RESORT</option> 
+                  <option value="nizuc"data-tipo="hotel">NIZUC RESORT</option>
+                  <option value="westin"data-tipo="hotel">WESTIN RESORT</option>
+                  <option value="solaris"data-tipo="hotel">SOLARIS RESORT</option>
+                  <option value="gr"data-tipo="hotel">GR SOLARIS</option> 
+                  <option value="brisas"data-tipo="hotel">BRISAS</option> 
+                  <option value="solymar"data-tipo="hotel">SOLYMAR</option >
+                  <option value="oasis1"data-tipo="hotel">OASIS SENS DEL MAR</option>
+                  <option value="crown1"data-tipo="hotel">CROWN PARADISE</option>
+                  <option value="riu10"data-tipo="hotel">RIU VENTURA</option>
+                  <option value="hyatt4"data-tipo="hotel">HYATT VIVID</option>
+                  <option value="ibero"data-tipo="hotel">IBEROSTAR CANCÚN</option>
+                  <option value="seat"data-tipo="hotel">SEADUST RESORT</option >
+                  <option value="hilton1"data-tipo="hotel">HILTON CANCÚN MAR CARIBE</option>
+                  <option value="hotel20"data-tipo="hotel">HOTEL EMPORIO CANCÚN</option>
+                  <option value="wy"data-tipo="hotel">WYNDHAM GRAND CANCÚN </option>
+                  <option value="grand5"data-tipo="hotel">GRAND OASIS CANCÚN</option>
+                  <option value="fiesta2"data-tipo="hotel">FIESTA AMERICANA CONDESA</option>
+                  <option value="the2"data-tipo="hotel">THE PYRAMID CANCÚN</option> 
+                  <option value="paradisus"data-tipo="hotel">PARADISUS CANCÚN</option>
+                  <option value="marriott"data-tipo="hotel">MARRIOTT CANCÚN</option>
+                  <option value="jw"data-tipo="hotel">JW MARRIOTT-CANCÚN</option> 
+                  <option value="hard"data-tipo="hotel">HARD ROCK CANCÚN</option> 
+                  <option value="sandos"data-tipo="hotel">SANDOS CANCÚN</option> 
+                  <option value="kempinski"data-tipo="hotel">KEMPINSKI RESORT</option>
+                  <option value="the1"data-tipo="hotel">THE ROYAL SANDS</option> 
+                  <option value="kuku"data-tipo="hotel">KUKULKAN RESORT</option>
+                  <option value="casa1"data-tipo="hotel">CASA TURQUESA</option> 
+                  <option value="occidental1"data-tipo="hotel">OCCIDENTAL TUCANCUN</option>
+                  <option value="paraiso1"data-tipo="hotel">PARAÍSO MARLIN VILLAS </option>
+                  <option value="riu9"data-tipo="hotel">RIU PALACE KUKULPAN</option>
+                  <option value="live"data-tipo="hotel">LIVE AQUA CANCÚN</option> 
+                  <option value="wes"data-tipo="hotel">WESTING LAGUNA MAR</option> 
+                  <option value="royal"data-tipo="hotel">ROYAL HOLIDAY</option> 
+                  <option value="beach1"data-tipo="hotel">BEACH PALACE</option> 
+                  <option value="hotel22"data-tipo="hotel">HOTEL NYX CANCÚN</option>
+                  <option value="hotel50"data-tipo="hotel">HOTEL FLAMINGO</option >
+                  <option value="hyatt3"data-tipo="hotel">HYATT ZILARA CANCÚN</option>
+                  <option value="sun"data-tipo="hotel">SUNSCAPE CANCÚN</option> 
+                  <option value="parkr"data-tipo="hotel">PARK ROYAL</option> 
+                  <option value="grandp"data-tipo="hotel">GRAND PARK ROYAL</option>
+                  <option value="sunset"data-tipo="hotel">SUNSET ROYAL BEACH</option>
+                  <option value="leb"data-tipo="hotel">LE BLANC SPA CANCÚN</option>
+                  <option value="royalton2"data-tipo="hotel">ROYALTON CHIC</option>
+                  <option value="porto"data-tipo="hotel">PORTO FINO CONDOS</option>
+                  <option value="ocean5"data-tipo="hotel">OCEAN VIBES CANCÚN</option>
+                  <option value="krystal1"data-tipo="hotel">KRYSTAL CANCÚN</option>
+                  <option value="alof"data-tipo="hotel">ALOF CANCÚN</option> 
+                  <option value="fiesta11"data-tipo="hotel">FIESTA AMERICANA CORAL</option>
+                  <option value="hyatt2"data-tipo="hotel">HYATT ZIVA CANCÚN</option>
+                  <option value="krystal"data-tipo="hotel">KRYSTAL GRAND CANCÚN</option>
+                  <option value="riu8"data-tipo="hotel">RIU CANCÚN</option> 
+                  <option value="riu7"data-tipo="hotel">RIU PALACE LAS AMÉRICAS</option>
+                  <option value="fiesta"data-tipo="hotel">FIESTA AMERICANA VILLAS</option>
+                  <option value="dreams4"data-tipo="hotel">DREAMS SANDS CANCÚN</option>
+                  <option value="beach"data-tipo="hotel">BEACHSCAPE KIN HA VILLAS</option>
+                  <option value="presidente"data-tipo="hotel">PRESIDENTE INTERCONTINENT</option>
+                  <option value="dos"data-tipo="hotel">DOS PLAYAS FARANDA</option>
+                  <option value="casa"data-tipo="hotel">CASA PLAYA TORTUGAS</option>
+                  <option value="riu6"data-tipo="hotel">RIU PALACE</option>
+                  <option value="maya1"data-tipo="hotel">MAYA CARIBE FARANDA CANCÚN</option>
+                  <option value="riu5"data-tipo="hotel">RIU CARIBE</option> 
+                  <option value="bre"data-tipo="hotel">BREATHLESS CANCÚN</option>
+                  <option value="sens1"data-tipo="hotel">SENS CANCÚN</option>
+                  <option value="grand3"data-tipo="hotel">GRAND OASIS PALM</option>
+                  <option value="occidental"data-tipo="hotel">OCCIDENTAL COSTA CANCÚN</option>
+                  <option value="aquamarina1"data-tipo="hotel">AQUAMARINA BEACH CANCÚN</option>
+                  <option value="ocean4"data-tipo="hotel">OCEAN SPA HOTEL</option>
+                  <option value="tem1"data-tipo="hotel">TEMPTATION CANCÚN</option>
+                </select> </div>
+                
+                <div class="campo"><label for="DESTINO">DESTINO:</label>
+                <select id= "destino" name="destino"required>
+                  <option value="disabled selected">SELECCIONA EL DESTINO</option>
+                   <option value="aeropuerto" data-tipo="aeropuerto">AEROPUERTO CANCÚN </option>
+                  <option value="zona" data-tipo="hotel">ZONA HOTELERA CANCÚN</option>
+                  <option value="moon" data-tipo="hotel">MOON PALACE</option>
+                  <option value="haven" data-tipo="hotel">HAVEN</option>
+                  <option value="hilton" data-tipo="hotel">HILTON CANCÚN</option>
+                  <option value="dreams" data-tipo="hotel">DREAMS NATURA</option>
+                  <option value="royalton" data-tipo="hotel">ROYALTON RIVIERA</option>
+                  <option value="royalton1" data-tipo="hotel">ROYALTON SPLASH</option>
+                  <option value="paraiso" data-tipo="hotel">PARAÍSO LA  BONITA</option>
+                  <option value="sensira" data-tipo="hotel">SENSIRA RESORT RIVIERA MAYA</option>
+                  <option value="crown" data-tipo="hotel">CROWN PARADISE RIVIERA MAYA</option>
+                  <option value="margaritaville" data-tipo="hotel">MARGA RITAVILLE ISLAND RIVIERA MAYA</option>
+                  <option value="desire1" data-tipo="hotel">DESIRE RIVIERA MAYA</option>
+                  <option value="secret" data-tipo="hotel">SECRET RIVIERA  MAYA</option>
+                  <option value="palmar" data-tipo="hotel">PALMAR BEACH SPA RIVIERA MAYA</option>
+                  <option value="hyatt" data-tipo="hotel">HYATT ZIVA RIVIERA MAYA</option>
+                  <option value="ocean" data-tipo="hotel">OCEAN CORAL AND TURQUESA</option>
+                  <option value="dreams2"data-tipo="hotel">DREAMS SAPHIRE AND SPA</option>
+                  <option value="excellent"data-tipo="hotel">EXCELLENCE RIVIERA MAYA</option>
+                  <option value="dreams" data-tipo="hotel">DREAMS RIVIERA CANCÚN</option>
+                  <option value="the" data-tipo="hotel">THE FIVES RIVIERA MAYA</option>
+                  <option value="dreams3" data-tipo="hotel">DREAMS JADE PUERTO MORELOS</option>
+                  <option value="el" data-tipo="hotel">EL CID SPA RESORT</option> 
+                  <option value="ventus" data-tipo="hotel">VENTUS MARINA CID</option>
+                  <option value="nic" data-tipo="hotel">NICKELODEON RIVIERA MAYA</option>
+                  <option value="gen" data-tipo="hotel">GENERATIONS RIVIERA MAYA</option>
+                  <option value="eld" data-tipo="hotel">EL DORADO ROYAL</option> 
+                  <option value="garza" data-tipo="hotel">GARZA BLANCA</option> 
+                  <option value="villa" data-tipo="hotel">VILLA DEL PALMAR</option>
+                  <option value="atelier" data-tipo="hotel">ATELIER PLAYA MUJERES </option>
+                  <option value="sls" data-tipo="hotel">SLS PLAYA MUJERES</option>
+                  <option value="laamada" data-tipo="hotel">LA AMADA PLAYA MUJERES </option>
+                  <option value="exc" data-tipo="hotel">EXCELLENCE PLAYA MUJERES</option>
+                  <option value="secrets2" data-tipo="hotel">SECRETS PLAYA MUJERES</option>
+                  <option value="dreas4" data-tipo="hotel">DREAMS PLAYA MUJERES</option>
+                  <option value="val" data-tipo="hotel">VALENTIN IMPERIAL</option> 
+                  <option value="vid" data-tipo="hotel">VIDANTA</option> 
+                  <option value="iber" data-tipo="hotel">IBEROSTAR PARAISO</option>
+                  <option value="secrets3" data-tipo="hotel">SECRETS MAROMA</option>
+                  <option value="chable" data-tipo="hotel">CHABLE MAROMA</option>
+                  <option value="maroma" data-tipo="hotel">MAROMA BELMOND RIVIERA MAYA</option>
+                  <option value="catalonia" data-tipo="hotel">CATALONIA PLAYA MAROMA</option>
+                  <option value="dorado" data-tipo="hotel">DORADO MAROMA</option>
+                  <option value="st" data-tipo="hotel">ST. REGIS KANAI</option>
+                  <option value="edition" data-tipo="hotel">EDITION KANAI</option>
+                  <option value="etereo" data-tipo="hotel">ETEREO KANAI</option >
+                  <option value="hacienda" data-tipo="hotel">HACIENDA TRES RÍOS</option>
+                  <option value="blue1" data-tipo="hotel">BLUE BAY GRAND ESMERALDA</option>
+                  <option value="trs1"data-tipo="hotel">TRS COSTA MUJERES</option>
+                  <option value="grand1"data-tipo="hotel">GRAND PALLADIUM COSTA MUJERES</option>
+                  <option value="riu1"data-tipo="hotel">RIU LATINO COSTA MUJERES</option>
+                  <option value="majestic"data-tipo="hotel">MAJESTIC COSTA MUJERES</option>
+                  <option value="catalonia1"data-tipo="hotel">CATALONIA GRAND COSTA  MUJERES</option>
+                  <option value="ocean1"data-tipo="hotel">OCEAN AZURE COSTA MUJERES</option>
+                  <option value="planet1"data-tipo="hotel">PLANET HOLLYWOOD</option> 
+                  <option value="secret4"data-tipo="hotel">SECRETS PLAYA BLANCA</option>
+                  <option value="riu3"data-tipo="hotel">RIU PALACE COSTA MUJERES</option>
+                  <option value="riu4"data-tipo="hotel">RIU DUNAMAR</option>
+                  <option value="ocean3"data-tipo="hotel">OCEAN MAYAN ROYALE</option> 
+                  <option value="hyatt1"data-tipo="hotel">HYATT ZILARA RIVIERA MAYA</option>
+                  <option value="blue3"data-tipo="hotel">BLUE DIAMOND</option> 
+                  <option value="fairmont1"data-tipo="hotel">FAIRMONT MAYAKOBA</option>
+                  <option value="banyan2"data-tipo="hotel">BANYAN TREE MAYAKOBA</option>
+                  <option value="rose"data-tipo="hotel">ROSE WOOD MAYAKOBA</option>
+                  <option value="andaz"data-tipo="hotel">data-tipo="hotel"ANDAZ MAYAKOBA</option> 
+                  <option value="grand4"data-tipo="hotel">GRAND VELAS</option> 
+                  <option value="grand2"data-tipo="hotel">GRAND PRINCESS RIVIERA</option>
+                  <option value="platinum"data-tipo="hotel">PLATINUM YUCATAN PRINCESS</option>
+                  <option value="ocean2"data-tipo="hotel">OCEAN RIVIERA PARADISE</option>
+                  <option value="viceroy"data-tipo="hotel">VICEROY RIVIERA MAYA</option>
+                  <option value="sandos1"data-tipo="hotel">SANDOS CARACOL</option> 
+                  <option value="secret1"data-tipo="hotel">SECRETS MOXCHE</option> 
+                  <option value="mareazul1"data-tipo="hotel">MAREAZUL BEACH RIVIERA MAYA</option>
+                  <option value="paradisus1"data-tipo="hotel">PARADISUS PLAYA DEL CARMEN</option>
+                  <option value="riviera"data-tipo="hotel">RIVIERA DEL SOL</option> 
+                  <option value="posada"data-tipo="hotel">POSADA MARIPOSA</option> 
+                  <option value="aldea"data-tipo="hotel">ALDEA THAI PLAYA DEL CARMEN</option>
+                  <option value="fiesta3"data-tipo="hotel">FIESTA INN PLAYA DEL CARMEN</option>
+                  <option value="kavia"data-tipo="hotel">KAVIA 5A AVENIDA</option> 
+                  <option value="cruz"data-tipo="hotel">CRUZ CON MAR</option> 
+                  <option value="oceania"data-tipo="hotel">OCEANIA</option>
+                  <option value="the3"data-tipo="hotel">THE REEF 28</option> 
+                  <option value="grand6"data-tipo="hotel">GRAND HYATT PLAYA DEL CARMEN</option>
+                  <option value="serenuty"data-tipo="hotel">SERENUTY PLAYA DEL CARMEN</option>
+                  <option value="wyndham"data-tipo="hotel">WYNDHAM ALLTRA PLAYA DEL CARMEN</option>
+                  <option value="hyatt5"data-tipo="hotel">HYATT VIVID PLAYA DEL CARMEN</option>
+                  <option value="plaza1"data-tipo="hotel">PLAZA PLAYA DEL CARMEN</option>
+                  <option value="holidY"data-tipo="hotel">HOLIDAY INN EXPRESS PLAYA DEL CARMEN</option>
+                  <option value="CARIBEAN1"data-tipo="hotel">CARIBEAN PARADISE AND SPA</option>
+                  <option value="the4"data-tipo="hotel">THE GREEN VILLAS BOUTIQUE</option>
+                  <option value="hacienda"data-tipo="hotel">HACIENDA REAL DEL CARIBE</option>
+                  <option value="nautilus"data-tipo="hotel">NAUTILUS RESORT</option> 
+                  <option value="mahekal"data-tipo="hotel">MAHEKAL RESORT</option> 
+                  <option value="paradisus2"data-tipo="hotel">PARADISUS-GRAND HYATT-MAHEKAL</option>
+                  <option value="ferry"data-tipo="hotel">FERRY PLAYA DEL CARMEN</option>
+                  <option value="hotel4"data-tipo="hotel">HOTEL RIU LUPITA</option>
+                  <option value="hotel5"data-tipo="hotel">HOTEL RIU TEQUILA</option> 
+                  <option value="hotel6"data-tipo="hotel">HOTEL RIU PALACE</option> 
+                  <option value="hotel7"data-tipo="hotel">HOTEL RIU YUCATAN</option> 
+                  <option value="hotel8"data-tipo="hotel">HOTEL IBEROSTAR QUETZAL</option>
+                  <option value="hotel9"data-tipo="hotel">HOTEL IBEROSTAR TUCAN</option>
+                  <option value="hotel10"data-tipo="hotel">HOTEL IBEROSTAR</option> 
+                  <option value="xcaret"data-tipo="hotel">XCARET MÉXICO</option> 
+                  <option value="xcaret1"data-tipo="hotel">XCARET ARTE</option> 
+                  <option value="hotel11"data-tipo="hotel">HOTEL OCCIDENTAL</option>
+                  <option value="dreams5"data-tipo="hotel">DREAMS PTO AVENTURAS</option>
+                  <option value="catalonia2"data-tipo="hotel">CATALONIA RIVIERA MAYA</option>
+                  <option value="esencia"data-tipo="hotel">ESENCIA RESORT</option> 
+                  <option value="puerto"data-tipo="hotel">PUERTO AVENTURAS BEACH</option>
+                  <option value="hard1"data-tipo="hotel">HARD ROCK</option>
+                  <option value="barcelo"data-tipo="hotel">BARCELO</option> 
+                  <option value="xpu"data-tipo="hotel">XPU-HA</option> 
+                  <option value="catalonia3"data-tipo="hotel">CATALONIA ROYAL</option>
+                  <option value="hotel12"data-tipo="hotel">HOTEL ÚNICO</option>
+                  <option value="grand7"data-tipo="hotel">GRAND PALLADIUM</option>
+                  <option value="hotel13"data-tipo="hotel">HOTEL SIRENIS</option>
+                  <option value="secrets4"data-tipo="hotel">SECRETS AKUMAL</option>
+                  <option value="grand8"data-tipo="hotel">GRAN OASIS TULUM</option>
+                  <option value="hotel14"data-tipo="hotel">HOTEL BAHÍA PRINCIPE GRAND</option>
+                  <option value="hotel15"data-tipo="hotel">HOTEL HILTON TULUM</option>
+                  <option value="hotel16"data-tipo="hotel">HOTEL CONRAD TULUM</option>
+                  <option value="catalonia4"data-tipo="hotel">CATALONIA ROYAL TULUM</option>
+                  <option value="mereva"data-tipo="hotel">MEREVA TULUM</option> 
+                  <option value="villa"data-tipo="hotel">VILLA CIELO TULUM</option>
+                  <option value="dreams6"data-tipo="hotel">DREAMS TULUM</option> 
+                  <option value="aldea1"data-tipo="hotel">ALDEA ZAMA</option> 
+                  <option value="tulum"data-tipo="hotel">TULUM CENTRO</option> 
+                  <option value="tulum1"data-tipo="hotel">TULUM-BOCAPAILA</option>
+                  <option value="ciquila"data-tipo="hotel">CHIQUILA</option>
+                  <option value="coba"data-tipo="hotel">COBA</option> 
+                  <option value="valladolid"data-tipo="hotel">VALLADOLID</option>
+                  <option value="chichen"data-tipo="hotel">CHICHEN-ITZA </option>
+                  <option value="merida"data-tipo="hotel">MÉRIDA</option>
+                  <option value="bacalar"data-tipo="hotel">BACALAR</option>
+                  <option value="mahahual"data-tipo="hotel">MAHAHUAL</option>
+                  <option value="ava"data-tipo="hotel">AVA RESORT</option> 
+                  <option value="nizuc"data-tipo="hotel">NIZUC RESORT</option>
+                  <option value="westin"data-tipo="hotel">WESTIN RESORT</option>
+                  <option value="solaris"data-tipo="hotel">SOLARIS RESORT</option>
+                  <option value="gr"data-tipo="hotel">GR SOLARIS</option> 
+                  <option value="brisas"data-tipo="hotel">BRISAS</option> 
+                  <option value="solymar"data-tipo="hotel">SOLYMAR</option >
+                  <option value="oasis1"data-tipo="hotel">OASIS SENS DEL MAR</option>
+                  <option value="crown1"data-tipo="hotel">CROWN PARADISE</option>
+                  <option value="riu10"data-tipo="hotel">RIU VENTURA</option>
+                  <option value="hyatt4"data-tipo="hotel">HYATT VIVID</option>
+                  <option value="ibero"data-tipo="hotel">IBEROSTAR CANCÚN</option>
+                  <option value="seat"data-tipo="hotel">SEADUST RESORT</option >
+                  <option value="hilton1"data-tipo="hotel">HILTON CANCÚN MAR CARIBE</option>
+                  <option value="hotel3"data-tipo="hotel">HOTEL EMPORIO CANCÚN</option>
+                  <option value="wy"data-tipo="hotel">WYNDHAM GRAND CANCÚN </option>
+                  <option value="grand5"data-tipo="hotel">GRAND OASIS CANCÚN</option>
+                  <option value="fiesta2"data-tipo="hotel">FIESTA AMERICANA CONDESA</option>
+                  <option value="the2"data-tipo="hotel">THE PYRAMID CANCÚN</option> 
+                  <option value="paradisus"data-tipo="hotel">PARADISUS CANCÚN</option>
+                  <option value="marriott"data-tipo="hotel">MARRIOTT CANCÚN</option>
+                  <option value="jw"data-tipo="hotel">JW MARRIOTT-CANCÚN</option> 
+                  <option value="hard"data-tipo="hotel">HARD ROCK CANCÚN</option> 
+                  <option value="sandos"data-tipo="hotel">SANDOS CANCÚN</option> 
+                  <option value="kempinsky"data-tipo="hotel">KEMPINSKI RESORT</option>
+                  <option value="the1"data-tipo="hotel">THE ROYAL SANDS</option> 
+                  <option value="kuku"data-tipo="hotel">KUKULKAN RESORT</option>
+                  <option value="casa1"data-tipo="hotel">CASA TURQUESA</option> 
+                  <option value="occidental1"data-tipo="hotel">OCCIDENTAL TUCANCUN</option>
+                  <option value="paraiso1"data-tipo="hotel">PARAÍSO MARLIN VILLAS </option>
+                  <option value="riu9"data-tipo="hotel">RIU PALACE KUKULPAN</option>
+                  <option value="live"data-tipo="hotel">LIVE AQUA CANCÚN</option> 
+                  <option value="wes"data-tipo="hotel">WESTING LAGUNA MAR</option> 
+                  <option value="royal"data-tipo="hotel">ROYAL HOLIDAY</option> 
+                  <option value="beach1"data-tipo="hotel">BEACH PALACE</option> 
+                  <option value="hotel2"data-tipo="hotel">HOTEL NYX CANCÚN</option>
+                  <option value="hotel1"data-tipo="hotel">HOTEL FLAMINGO</option >
+                  <option value="hyatt3"data-tipo="hotel">HYATT ZILARA CANCÚN</option>
+                  <option value="sun"data-tipo="hotel">SUNSCAPE CANCÚN</option> 
+                  <option value="parkr"data-tipo="hotel">PARK ROYAL</option> 
+                  <option value="grandp"data-tipo="hotel">GRAND PARK ROYAL</option>
+                  <option value="sunset"data-tipo="hotel">SUNSET ROYAL BEACH</option>
+                  <option value="leb"data-tipo="hotel">LE BLANC SPA CANCÚN</option>
+                  <option value="royalton2"data-tipo="hotel">ROYALTON CHIC</option>
+                  <option value="porto"data-tipo="hotel">PORTO FINO CONDOS</option>
+                  <option value="ocean5"data-tipo="hotel">OCEAN VIBES CANCÚN</option>
+                  <option value="krystal1"data-tipo="hotel">KRYSTAL CANCÚN</option>
+                  <option value="alof"data-tipo="hotel">ALOF CANCÚN</option> 
+                  <option value="fiesta1"data-tipo="hotel">FIESTA AMERICANA CORAL</option>
+                  <option value="hyatt2"data-tipo="hotel">HYATT ZIVA CANCÚN</option>
+                  <option value="krystal"data-tipo="hotel">KRYSTAL GRAND CANCÚN</option>
+                  <option value="riu8"data-tipo="hotel">RIU CANCÚN</option> 
+                  <option value="riu7"data-tipo="hotel">RIU PALACE LAS AMÉRICAS</option>
+                  <option value="fiesta"data-tipo="hotel">FIESTA AMERICANA VILLAS</option>
+                  <option value="dreams4"data-tipo="hotel">DREAMS SANDS CANCÚN</option>
+                  <option value="beach"data-tipo="hotel">BEACHSCAPE KIN HA VILLAS</option>
+                  <option value="presidente"data-tipo="hotel">PRESIDENTE INTERCONTINENT</option>
+                  <option value="dos"data-tipo="hotel">DOS PLAYAS FARANDA</option>
+                  <option value="casa"data-tipo="hotel">CASA PLAYA TORTUGAS</option>
+                  <option value="riu6"data-tipo="hotel">RIU PALACE</option>
+                  <option value="maya1"data-tipo="hotel">MAYA CARIBE FARANDA CANCÚN</option>
+                  <option value="riu5"data-tipo="hotel">RIU CARIBE</option> 
+                  <option value="bre"data-tipo="hotel">BREATHLESS CANCÚN</option>
+                  <option value="sens1"data-tipo="hotel">SENS CANCÚN</option>
+                  <option value="grand3"data-tipo="hotel">GRAND OASIS PALM</option>
+                  <option value="occidental"data-tipo="hotel">OCCIDENTAL COSTA CANCÚN</option>
+                  <option value="aquamarina1"data-tipo="hotel">AQUAMARINA BEACH CANCÚN</option>
+                  <option value="ocean4"data-tipo="hotel">OCEAN SPA HOTEL</option>
+                  <option value="tem1"data-tipo="hotel">TEMPTATION CANCÚN</option>
+                </select></div></div>
+                <div class="fila"><div class="campo"><label for="fecha">FECHA DE RESERVA:</label><input type="date" id="fecha" name="fecha" placeholder="FECHA DE RESERVA" required></div>
+                <div class="campo"> <label for="hora">HORA DE VUELO:</label><input type="time" id="hora" name="hora" placeholder="HORA DE RESERVA" required></div></div>
+                <div class="fila"><div class="campo"><label for="NUMVUELO">NÚMERO DE VUELO/ AEROLINEA:</label><input type="text" id="vuelo" name="vuelo" placeholder="NÚMERO DE VUELO/AEROLINEA"></div>
+                <div class="campo"><label for="NUMPERSONAS">NÚMERO DE PERSONAS:</label><select id="personas" name="personas"required>
+                  <option value="" disabled selected>NÚMERO DE PERSONAS</option>
+                  <option value="1">1</option>
+                  <option value="2">2</option>
+                  <option value="3">3</option>
+                  <option value="4">4</option>
+                  <option value="5">5</option>
+                  <option value="6">6</option>
+                  <option value="7">7</option>
+                  <option value="8">8</option>
+                  </select></div></div>
+                <div class="fila">
+  <div class="campo">
+    <label for="peticiones">
+      PETICIONES ESPECIALES:
+      <span class="tooltip">❓
+        <span class="tooltip-text">
+          Ejemplos: silla para bebé, transporte adaptado, equipaje extra, solicitudes especiales de ruta.
+        </span>
+      </span>
+    </label>
+    <input type="text" id="peticiones" name="peticiones" placeholder="PETICIONES ESPECIALES">
+  </div>
+</div>
+                <div class="boton-cotizar">
+                <button type="submit">COTIZAR</button>
+            </form><br></div>
+    </div></div>
+    <section class="pregunta-especial">
+  <p><center>Si requieres más personas o un servicio especial <a href="contacto.html">contáctanos</center></a></p><br>
+</section>
+         
+    <!--PIE DE PÁGINA-->
+      <footer class="footer">
+    <div class="footer-container">
+      <!--izquierda LOGO de la empresa-->
+      <div class="footer-izquierda">
+        <br><img src="LOGO-PIE-PAGINA.jpeg" alt="logoSoregey" class="footer-logo">
+      </div>
+         <!--DERECHA DEL CUADRO AZUL-->
+  <div class="footer-derecha">
+  <a href="preguntas.html" class="faq-link"><strong>PREGUNTAS FRECUENTES</strong></a>
+
+  <p><strong>CONTÁCTANOS</strong></p>
+
+  <!-- WhatsApp -->
+<p>
+  <a href="https://wa.me/9983975291" target="_blank" class="contact-link">
+    <i class="fab fa-whatsapp"></i>&nbsp; 9983975291
+  </a>
+  /
+  <a href="https://wa.me/9983947272" target="_blank" class="contact-link">
+    9983947272
+  </a>
+</p>
+  <!-- Correo -->
+  <p>
+    <a href="mailto:transportadora.soregey22@gmail.com" class="contact-link">
+      <i class="fas fa-envelope"></i>&nbsp;&nbsp;transportadora.soregey22@gmail.com
+    </a>
+  </p>
+
+  <!-- Facebook -->
+  <p>
+    <a href="https://www.facebook.com/profile.php?id=61550115497462" target="_blank" class="contact-link">
+      <i class="fab fa-facebook"></i>&nbsp;&nbsp;Facebook
+    </a>
+  </p>
+  <!-- Instagram -->
+  <p>
+    <a href="https://www.instagram.com/tt.soregey.cancun?igsh=ejZ5Y2J1ODdrODM=" target="_blank" class="contact-link">
+      <i class="fab fa-instagram"></i>&nbsp;&nbsp;Instagram
+    </a>
+  </p>
+
+  <!-- Ubicación (sin enlace) -->
+  <p><i class="fas fa-map-marker-alt"></i>&nbsp;&nbsp;Cancún, Quintana Roo</p>
+</div>
+    </div>
+      </footer>
+     <script>
+(() => {
+  const form        = document.getElementById('form-reserva');
+  const origenSel   = document.getElementById('origen');
+  const destinoSel  = document.getElementById('destino');
+
+  form.addEventListener('submit', (e) => {
+    e.preventDefault();
+
+    // 1) Validación Aeropuerto ↔ Hotel usando data-tipo
+    const tipoOrigen  = origenSel.selectedOptions[0]?.dataset.tipo;
+    const tipoDestino = destinoSel.selectedOptions[0]?.dataset.tipo;
+
+    if (!tipoOrigen || !tipoDestino || tipoOrigen === tipoDestino) {
+      alert('Regla: debe ser Aeropuerto ↔ Hotel (una de las dos opciones debe ser Aeropuerto y la otra Hotel).');
+      return;
+    }
+
+    // 2) Guardar datos del formulario en sessionStorage
+    const datos = Object.fromEntries(new FormData(form).entries());
+    sessionStorage.setItem('reserva', JSON.stringify(datos));
+
+    // 3) Redirigir a la página de resultados
+    window.location.href = 'resultados.html';
+  });
+})();
+</script>
+<script src="fab.js"></script>      <!-- flotante, si lo usas -->
+<script>/* menú hamburguesa: tu código de abrir/cerrar */</script>
+<script>/* el script UNICO de submit (el de arriba) */</script>
+    </body>
+      </html>

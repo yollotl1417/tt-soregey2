@@ -1,0 +1,157 @@
+<!doctype html>
+<html lang="es"> 
+    <head>
+      <meta  charset="UTF-8">
+      <meta name="viewport"
+      content="width=device-width,initial-scale=1.0">
+      <link rel="stylesheet" href="style.css">
+      <link rel="stylesheet" href="fab.css">
+        <link rel="stylesheet" href="http://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"><!--link para que te agregué los iconos de las redes-->
+      <title>Servicios|TT Soregey SA de CV</title>
+      <link rel="stylesheet" href="style.css" />
+      </head>
+      <body>
+    <!--ENCABEZADO-->
+    <header class="encabezado">
+      <div class="logo-texto">
+        <img src="logoSoregey.png" alt="logoSoregey">
+        <span class="slogan">Tu mejor transporte confiable y <br>seguro en el Caribe Mexicano</span>
+         <!-- Botón hamburguesa SOLO para móvil -->
+  <button class="menu-toggle" aria-controls="nav" aria-expanded="false" aria-label="Abrir menú">☰</button>
+      </div>
+      <nav class="nav-menu">
+        <a href="index.html">INICIO</a>
+      <div class="dropdown">
+        <a href="#">SERVICIOS</a>
+        <div class="dropdown-content">
+          <a href="unidades.html">UNIDADES</a>
+          <a href="servicios.html">SERVICIOS</a>
+        </div>
+      </div>
+        <a href="contacto.html">CONTACTO</a>
+      </nav>
+    </header><!--hasta aca se acaba el menu de navegacion-->
+
+    <!-- CUADRO AZUL -->
+  <section class="contacto-titulo">
+    <h2>SI NO ENCUENTRAS TU DESTINO CONTÁCTANOS</h2>
+  </section>
+
+  <!-- FORMULARIO Y DATOS -->
+  <section class="formulario-contacto">
+    <div class="formulario">
+      <h3>CONTÁCTANOS</h3>
+      <form action="https://formsubmit.co/yolltl17@gmail.com" method="POST"><!--este correo se cambia por el de la empresa-->
+        <input type="hidden" name="_next" value="gracias.html">
+        <input type="hidden" name="_captcha" value="false">
+
+        <input type="text" name="nombre" placeholder="NOMBRE" required />
+        <input type="tel" name="telefono" placeholder="NÚMERO DE TELÉFONO" required />
+        <input type="email" name="correo" placeholder="CORREO ELECTRÓNICO" required />
+        <input type="text" name="destino" placeholder="DESTINO QUE BUSCAS" />
+        <textarea name="mensaje" placeholder="MENSAJE" required></textarea>
+        <button type="submit">ENVIAR MENSAJE</button>
+      </form>
+    </div>
+
+    <!-- INFORMACIÓN DE CONTACTO -->
+    <div class="info-contacto">
+      <h4>ENVÍANOS UN MENSAJE DIRECTO</h4>
+       <strong>WhatsApp:</strong><a href="https://wa.me/9983975291" target="_blank" class="contact-whats">
+    9983975291
+  </a>
+  /
+  <a href="https://wa.me/9983947272" target="_blank" class="contact-whats1">
+    9983947272
+  </a>
+      <p><strong>Correo:</strong> transportadora.soregey22@gmail.com</p>
+      <h4>¡SÍGUENOS EN NUESTRAS REDES SOCIALES!</h4>
+      <div class="redes">
+        <a href="https://www.facebook.com/profile.php?id=61550115497462" target="_blank" ><img src="facebook.png" alt="facebook"></a>
+        <a href="https://www.instagram.com/tt.soregey.cancun?igsh=ejZ5Y2J1ODdrODM=" target="_blank"><img src="instagram.png" alt="instagram"></a>
+        <img src="web.png" alt="web">
+        <img src="tripadvisor.png" alt="tripadvisor">
+      </div>
+      <p>Envíanos tus consultas y contáctanos para planear tu próximo viaje. Estamos aquí para ofrecerte
+        la mejor experiencia en transportación turística.</p>
+    </div>
+  </section>
+      <!--PIE DE PÁGINA-->
+      <footer class="footer">
+    <div class="footer-container">
+      <!--izquierda LOGO de la empresa-->
+      <div class="footer-izquierda">
+        <br><img src="LOGO-PIE-PAGINA.jpeg" alt="logoSoregey" class="footer-logo">
+      </div>
+         <!--DERECHA DEL CUADRO AZUL-->
+  <div class="footer-derecha">
+  <a href="preguntas.html" class="faq-link"><strong>PREGUNTAS FRECUENTES</strong></a>
+
+  <p><strong>CONTÁCTANOS</strong></p>
+
+  <!-- WhatsApp -->
+ <p>
+  <a href="https://wa.me/9983975291" target="_blank" class="contact-link">
+    <i class="fab fa-whatsapp"></i>&nbsp; 9983975291
+  </a>
+  /
+  <a href="https://wa.me/9983947272" target="_blank" class="contact-link">
+    9983947272
+  </a>
+</p>
+  <!-- Correo -->
+  <p>
+    <a href="mailto:transportadora.soregey22@gmail.com" class="contact-link">
+      <i class="fas fa-envelope"></i>&nbsp;&nbsp;transportadora.soregey22@gmail.com
+    </a>
+  </p>
+
+  <!-- Facebook -->
+  <p>
+    <a href="https://www.facebook.com/profile.php?id=61550115497462" target="_blank" class="contact-link">
+      <i class="fab fa-facebook"></i>&nbsp;&nbsp;Facebook
+    </a>
+  </p>
+  <!-- Instagram -->
+  <p>
+    <a href="https://www.instagram.com/tt.soregey.cancun?igsh=ejZ5Y2J1ODdrODM=" target="_blank" class="contact-link">
+      <i class="fab fa-instagram"></i>&nbsp;&nbsp;Instagram
+    </a>
+  </p>
+
+  <!-- Ubicación (sin enlace) -->
+  <p><i class="fas fa-map-marker-alt"></i>&nbsp;&nbsp;Cancún, Quintana Roo</p>
+</div>
+    </div>
+      </footer>
+      <script>
+  const toggle = document.querySelector('.menu-toggle');
+  const nav = document.querySelector('.nav-menu');
+  const serviciosLink = document.querySelector('.dropdown > .has-sub');
+  const dropdown = serviciosLink?.parentElement;
+
+  // Abrir/cerrar panel principal
+  toggle.addEventListener('click', () => {
+    const opened = nav.classList.toggle('open');
+    toggle.setAttribute('aria-expanded', opened);
+  });
+
+  // Abrir/cerrar submenú SOLO en móvil
+  serviciosLink.addEventListener('click', (e) => {
+    if (window.innerWidth <= 768) {
+      e.preventDefault();
+      dropdown.classList.toggle('open');
+    }
+  });
+
+  // Cerrar el panel si se cambia a desktop
+  window.addEventListener('resize', () => {
+    if (window.innerWidth > 768) {
+      nav.classList.remove('open');
+      dropdown.classList.remove('open');
+      toggle.setAttribute('aria-expanded', 'false');
+    }
+  });
+</script>
+<script src="fab.js"></script>
+      </body></html>

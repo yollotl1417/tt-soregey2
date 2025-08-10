@@ -1,0 +1,164 @@
+<!doctype html>
+<html lang="es"> 
+    <head>
+      <meta  charset="UTF-8">
+      <meta name="viewport"
+      content="width=device-width,initial-scale=1.0">
+      <link rel="stylesheet" href="style.css">
+      <link rel="stylesheet" href="fab.css">
+        <link rel="stylesheet" href="http://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"><!--link para que te agregué los iconos de las redes-->
+      <title>Servicios|TT Soregey SA de CV</title>
+      </head>
+      <body>
+    <!--ENCABEZADO-->
+    <header class="encabezado">
+      <div class="logo-texto">
+        <img src="logoSoregey.png" alt="logoSoregey">
+        <span class="slogan">Tu mejor transporte confiable y <br>seguro en el Caribe Mexicano</span>
+         <!-- Botón hamburguesa SOLO para móvil -->
+  <button class="menu-toggle" aria-controls="nav" aria-expanded="false" aria-label="Abrir menú">☰</button>
+      </div>
+      <nav class="nav-menu">
+        <a href="index.html">INICIO</a>
+      <div class="dropdown">
+        <a href="#">SERVICIOS</a>
+        <div class="dropdown-content">
+          <a href="unidades.html">UNIDADES</a>
+          <a href="servicios.html">SERVICIOS</a>
+        </div>
+      </div>
+        <a href="contacto.html">CONTACTO</a>
+      </nav>
+    </header><!--hasta aca se acaba el menu de navegacion-->
+       <!--apartado de servicios-->
+      <section class="Unidades" id="unidades">
+        <div class="barra-servicios"> <!--franja con servicios rapidos mas boton reservar-->
+          <p>TRASLADOS </p>
+          <p>AEROPUERTO - HOTEL</p>
+           <p>HOTEL - AEROPUERTO</p>
+          <a href="reserva.html"><button>RESERVA AHORA</button></a><!--boton que lleva a reservas-->
+      </div>
+      <!--SLIDER PRESENTACION IMAGENES-->
+    <section class="hero-carousel" aria-label="Galería principal">
+  <div class="hc-track">
+    <div class="hc-slide"><img src="TOUR1.gif" alt="Imagen 1"></div>
+    <div class="hc-slide"><img src="TOUR2.gif" alt="Imagen 2"></div>
+    <div class="hc-slide"><img src="TOUR3.gif" alt="Imagen 3"></div>
+    <div class="hc-slide"><img src="TOUR4.gif" alt="Imagen 4"></div>
+    <div class="hc-slide"><img src="TOUR5.gif" alt="Imagen 5"></div>
+  </div>
+
+  <div class="hc-dots"></div>
+</section>
+     <!--va a mostrar todas las imagenes como carrousel-->
+
+    <!--SECCION DE SERVICIOS-->
+    <section class="seccion-servicios">
+        <h1><br><center>SERVICIOS QUE SE OFRECEN</center></h1>
+    </section>
+    <section class="servicio">
+        <div class="servicio-item">
+            <img src="trasladoaeropuerto.png" alt="Trasladosaeropuerto-hotel"/>
+            <p>AEROPUERTO -HOTEL<BR>HOTEL - AEROPUERTO</p>
+        </div>
+        <div class="servicio-item">
+            <img src="trasladotour.png" alt="TrasladosTOUR"/>
+            <img src="trasladotour2.png" alt="TrasladosTOUR2"/>
+            <img src="trasladotour3.png" alt="TrasladosTOUR3"/>
+            <P>TOURS Y CENOTES</P>
+        </div>
+        <div class="servicio-item">
+            <img src="trasladorestaurante.png" alt="TrasladosRESTAURANTES"/>
+            <img src="trasladosrestaurantes2.png" alt="trasladosrestaurantes2"/>
+            <p>RESTAURANTES Y CLUBS NOCTURNOS</p>
+        </div>
+        <div class="servicio-item">
+            <img src="trasladosactividades.png" alt="TrasladosACTIVIDADES"/>
+            <p>ACTIVIDADES ACUATICAS</p>
+        </div>
+       <div class="servicio-item">
+            <img src="trasladoscampos.png" alt="TrasladoCAMPOS"/>
+            <img src="trasladoscampos2.png" alt="trasladosCAMPOS2"/>
+            <p>CAMPOS DE GOLF Y MARINAS</p>
+        </div>
+    </section>
+      <!--PIE DE PÁGINA-->
+      <footer class="footer">
+    <div class="footer-container">
+      <!--izquierda LOGO de la empresa-->
+      <div class="footer-izquierda">
+        <br><img src="LOGO-PIE-PAGINA.jpeg" alt="logoSoregey" class="footer-logo">
+      </div>
+         <!--DERECHA DEL CUADRO AZUL-->
+  <div class="footer-derecha">
+  <a href="preguntas.html" class="faq-link"><strong>PREGUNTAS FRECUENTES</strong></a>
+
+  <p><strong>CONTÁCTANOS</strong></p>
+
+  <!-- WhatsApp -->
+<p>
+  <a href="https://wa.me/9983975291" target="_blank" class="contact-link">
+    <i class="fab fa-whatsapp"></i>&nbsp; 9983975291
+  </a>
+  /
+  <a href="https://wa.me/9983947272" target="_blank" class="contact-link">
+    9983947272
+  </a>
+</p>
+  <!-- Correo -->
+  <p>
+    <a href="mailto:transportadora.soregey22@gmail.com" class="contact-link">
+      <i class="fas fa-envelope"></i>&nbsp;&nbsp;transportadora.soregey22@gmail.com
+    </a>
+  </p>
+
+  <!-- Facebook -->
+  <p>
+    <a href="https://www.facebook.com/profile.php?id=61550115497462" target="_blank" class="contact-link">
+      <i class="fab fa-facebook"></i>&nbsp;&nbsp;Facebook
+    </a>
+  </p>
+  <!-- Instagram -->
+  <p>
+    <a href="https://www.instagram.com/tt.soregey.cancun?igsh=ejZ5Y2J1ODdrODM=" target="_blank" class="contact-link">
+      <i class="fab fa-instagram"></i>&nbsp;&nbsp;Instagram
+    </a>
+  </p>
+
+  <!-- Ubicación (sin enlace) -->
+  <p><i class="fas fa-map-marker-alt"></i>&nbsp;&nbsp;Cancún, Quintana Roo</p>
+</div>
+    </div>
+      </footer>
+      <script>
+  const toggle = document.querySelector('.menu-toggle');
+  const nav = document.querySelector('.nav-menu');
+  const serviciosLink = document.querySelector('.dropdown > .has-sub');
+  const dropdown = serviciosLink?.parentElement;
+
+  // Abrir/cerrar panel principal
+  toggle.addEventListener('click', () => {
+    const opened = nav.classList.toggle('open');
+    toggle.setAttribute('aria-expanded', opened);
+  });
+
+  // Abrir/cerrar submenú SOLO en móvil
+  serviciosLink.addEventListener('click', (e) => {
+    if (window.innerWidth <= 768) {
+      e.preventDefault();
+      dropdown.classList.toggle('open');
+    }
+  });
+
+  // Cerrar el panel si se cambia a desktop
+  window.addEventListener('resize', () => {
+    if (window.innerWidth > 768) {
+      nav.classList.remove('open');
+      dropdown.classList.remove('open');
+      toggle.setAttribute('aria-expanded', 'false');
+    }
+  });
+</script>
+<script src="fab.js"></script>
+      </body>
+</html>
